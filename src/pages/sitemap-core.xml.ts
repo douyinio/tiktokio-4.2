@@ -13,7 +13,6 @@ export const GET: APIRoute = async () => {
     { path: '/tiktok-thumbnail-downloader/', priority: 0.7, changefreq: 'monthly' },
     { path: '/download-tiktok-video/', priority: 0.8, changefreq: 'weekly' },
     { path: '/musical-down-tiktok-downloader/', priority: 0.7, changefreq: 'monthly' },
-    { path: '/savefrom-download-from-tiktok/', priority: 0.7, changefreq: 'monthly' },
     { path: '/savetik-download-tiktok-video-without-watermark-free/', priority: 0.8, changefreq: 'weekly' },
     { path: '/savett-tiktok-downloader-save-tiktok-videos/', priority: 0.7, changefreq: 'monthly' },
     { path: '/snaptik-tiktok-downloader-download-video-tiktok-without-watermark/', priority: 0.7, changefreq: 'monthly' },

@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
   const corePaths = [
     '/', '/tiktok-downloader/', '/tiktok-video-downloader/', '/tiktok-photo-downloader/',
     '/tiktok-thumbnail-downloader/', '/download-tiktok-video/', '/musical-down-tiktok-downloader/',
-    '/savefrom-download-from-tiktok/', '/savetik-download-tiktok-video-without-watermark-free/',
+    '/savetik-download-tiktok-video-without-watermark-free/',
     '/savett-tiktok-downloader-save-tiktok-videos/', '/snaptik-tiktok-downloader-download-video-tiktok-without-watermark/',
     '/ssstiktok-download-tiktok-videos-without-watermark-free-tiktok-video-downloader/',
     '/tikmate-tiktok-downloader-without-watermark-in-hd/',

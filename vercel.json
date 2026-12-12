@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/savefrom-download-from-tiktok",
+      "destination": "/tiktok-video-downloader/",
+      "permanent": true
+    },
+    {
+      "source": "/savefrom-download-from-tiktok/",
+      "destination": "/tiktok-video-downloader/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang([a-z]{2})/savefrom-download-from-tiktok",
+      "destination": "/:lang/tiktok-video-downloader/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang([a-z]{2})/savefrom-download-from-tiktok/",
+      "destination": "/:lang/tiktok-video-downloader/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
