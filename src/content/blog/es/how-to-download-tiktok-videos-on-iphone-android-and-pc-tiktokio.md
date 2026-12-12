@@ -15,7 +15,7 @@ title: Cómo descargar vídeos de TikTok en iPhone, Android y PC
 
 Así pues, aquí tenemos a TikTok, que no solo te quita tiempo, sino que además te hace perderlo de otra forma. Mientras tanto, esos vídeos cortos tan llamativos, divertidos, retro y, sin duda, adictivos que van apareciendo al desplazarte hacia abajo te mantienen riendo, aprendiendo o simplemente entretenido durante horas. Sin embargo, ¿qué pasaría si el usuario encontrara una aplicación fácil de usar dedicada a guardar sketches divertidísimos, recetas, tutoriales o incluso retos de baile para aprender más tarde y descargarlos para usarlos cuando y donde quiera, incluso sin conexión?
 
-![Tiktokio-Tiktok Downlaoder](/images/how-to-download-tiktok-video-with-tiktokio.webp "Tiktokio - Cómo descargar vídeos de TikTok")
+![Tiktokio-Tiktok Downloader](/images/how-to-download-tiktok-video-with-tiktokio.webp "Tiktokio - Cómo descargar vídeos de TikTok")
 
 En esta entrada del blog, te mostraremos exactamente cómo [descargar vídeos de TikTok](https://tiktokio.cam/) en tu iPhone, Android o PC. Y hemos incluido algunas herramientas como tiktokio.cam, entre otras, para que puedas consultarlas de forma rápida y sencilla. Además, como consejo extra, te contamos un poco sobre cómo descargar vídeos de Twitter usando ssstwitter.
 

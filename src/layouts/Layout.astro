@@ -116,7 +116,7 @@ const pathWithoutLang = Astro.url.pathname.replace(/^\/(it|vi|ar|fr|de|es|hi|id|
     <meta property="og:site_name" content="TikTokio" />
     <meta name="application-name" content="TikTokio" />
     <meta name="apple-mobile-web-app-title" content="TikTokio" />
-    <meta property="og:locale" content={lang === 'en' ? 'en_US' : `${lang}_${lang.toUpperCase()}`} />
+    <meta property="og:locale" content={({en:'en_US',it:'it_IT',vi:'vi_VN',ar:'ar_AR',fr:'fr_FR',de:'de_DE',es:'es_ES',hi:'hi_IN',id:'id_ID',ru:'ru_RU',pt:'pt_BR',ko:'ko_KR',tl:'tl_PH',nl:'nl_NL',ms:'ms_MY',tr:'tr_TR'} as Record<string,string>)[lang] ?? 'en_US'} />
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:alt" content={title} />
     <meta property="og:image:width" content="1200" />

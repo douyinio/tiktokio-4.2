@@ -14,7 +14,7 @@ import { Icon } from "astro-icon/components";
 // Get current language and create translation function
 const safeUrl = Astro.url || new URL('/', Astro.site || 'http://localhost:4321');
 const lang = getLangFromUrl(safeUrl);
-const t = useTranslations("en");
+const t = useTranslations(lang);
 
 // Helper function to create localized paths (if needed)
 function localizePath(path: string) {

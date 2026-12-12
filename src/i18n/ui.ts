@@ -194,22 +194,22 @@ export const ui = {
     'main.heading6_text': 'TikTokio does not store history or logs of the videos you download.',
 
 	'tvd.h2': 'How it Works to Download TikTok videos Online',
-	'tvd.text': 'Welcome to TikTokio - TikTok video downloader Online. Download TikTok videos watermark-free in HD quality with TikTokio in a world where popular material on TikTok becomes viral in an instant. Our free Online Video Downlaoder provides everything you need. Someone who just wants to <a href="/savett-tiktok-downloader-save-tiktok-videos/">Save TikTok video</a>. Tiktokio comes with One of the biggest advantages of its universal device compatibility. Unlike other TikTok downloader apps that are platform-specific, our web-based TikTok Downlaod tool works on every device with any browser. Here is how to <a href="/savefrom-download-from-tiktok/">download TikTok videos</a> without watermark on different devices:',
+	'tvd.text': 'Welcome to TikTokio - TikTok video downloader Online. Download TikTok videos watermark-free in HD quality with TikTokio in a world where popular material on TikTok becomes viral in an instant. Our free Online Video Downloader provides everything you need. Someone who just wants to <a href="/savett-tiktok-downloader-save-tiktok-videos/">Save TikTok video</a>. Tiktokio comes with One of the biggest advantages of its universal device compatibility. Unlike other TikTok downloader apps that are platform-specific, our web-based TikTok Download tool works on every device with any browser. Here is how to <a href="/savefrom-download-from-tiktok/">download TikTok videos</a> without watermark on different devices:',
 	'tvd.how1': 'Copy the TikTok Video Link',
 	'tvd.how1text': 'Open TikTok app, TikTok Lite or Website and copy the video link you want to download.',
 	'tvd.how2': 'Paste the TikTok Video URL',
 	'tvd.how2text': 'Paste the copied TikTok Video link into our TikTok downloader <a href="/download-tiktok-video/">Tiktokio</a> input field.',
 	'tvd.how3': 'Download TikTok Video',
-	'tvd.how3text': 'After process to retreive the The Videos. Click "Download" to get your favorite Tiktok download and save the video to your device in seconds.',
+	'tvd.how3text': 'After process to retrieves the video. Click "Download" to get your favorite Tiktok download and save the video to your device in seconds.',
 	
 
 	'dtv.th2': 'TikTokio - Download TikTok Videos Without Watermark in Seconds',
-	'dtv.text': 'TikTokio helps users to <a href="/download-tiktok-video/">Download TikTok videos</a> in the best possible quality, especially without the annoying watermark easily. Out tool uses most reliable and popular method for downloading TikTok videos in high quality without watermarks. TikTokio free, web-based option that require no installation, just copy the video link from TikTok and paste it into the TikTok Video downloader Online.',
+	'dtv.text': 'TikTokio helps users to <a href="/download-tiktok-video/">Download TikTok videos</a> in the best possible quality, especially without the annoying watermark easily. Our tool uses most reliable and popular method for downloading TikTok videos in high quality without watermarks. TikTokio free, web-based option that require no installation, just copy the video link from TikTok and paste it into the TikTok Video downloader Online.',
 	'dtv.text1': 'TikTokio is the most consistent and user-friendly choice right now as TikTok Downloading tools. It reliably delivers watermark-free videos in HD. The process is quite simple: copy the TikTok Video link, paste it on the site and download. It works across devices (phone, tablet, PC) without ads overwhelming the experience or forcing sign-ups.',
 
 	
 	'dtv.h2': 'How to download TikTok videos free without watermark with TikTokio',
-	'dtv.how2text': 'Discover how TikTokio let the users to download TikTok videos without watermark in HD quality for free. Using reliable online Video Downloadet tools to Save TikTok videos easily—no app needed. Fast, safe and works in seconds. If you Want to save TikTok videos without the annoying watermark? Use the best free tools to download TikTok video in Full HD/MP4. Here is the step-by-step guide with top downloader that work perfectly.',
+	'dtv.how2text': 'Discover how TikTokio let the users to download TikTok videos without watermark in HD quality for free. Using reliable online Video Downloader tools to Save TikTok videos easily—no app needed. Fast, safe and works in seconds. If you Want to save TikTok videos without the annoying watermark? Use the best free tools to download TikTok video in Full HD/MP4. Here is the step-by-step guide with top downloader that work perfectly.',
 	'dtv.how1': 'Find & Copy TikTok Video URL',
 	'dtv.how1text': 'Open the TikTok app or website and find your desired video (it must be public). Tap Share (arrow icon) → Copy Link',
 	'dtv.how2': 'Visit TikTokio',
@@ -217,9 +217,9 @@ export const ui = {
 	
 	
 	'dtv.how3': 'Paste the Video URL',
-	'dtv.how3paste': 'Paste the link into the TikTokio - TikTok downloader <a href="/download-tiktok-video/">https://tiktokio.cam]</a> input box.',
+	'dtv.how3paste': 'Paste the link into the TikTokio - TikTok downloader <a href="/download-tiktok-video/">tiktokio.cam</a> input box.',
 	'dtv.how4': 'Download TikTok Video',
-	'dtv.how4text': 'After process TikTokio will retreive the TikTok Videos. Click <strong>"Download"</strong> to Download your favorite Tiktok Video and Save TikTok video to your device in seconds.',
+	'dtv.how4text': 'After process TikTokio will retrieve the TikTok Videos. Click <strong>"Download"</strong> to Download your favorite Tiktok Video and Save TikTok video to your device in seconds.',
 	
 
 
@@ -237,7 +237,7 @@ export const ui = {
 	'how.step1': 'Copy TikTok Video Link',
     'how.step1text': 'Open the TikTok app or website and Find and copy TikTok Video link by tapping <strong>"Share"</strong> and <strong>"Copy Link"</strong>.',
 	'how.step2': 'Paste and Process',
-    'how.step2text': 'Open TikTokio <a href="/" class="hover:text-white underline">[https://tiktokio.cam]</a> and Paste the TikTok Copied Video link into the box and hit the <strong>"Download"</strong>.',
+    'how.step2text': 'Open TikTokio <a href="/" class="hover:text-white underline">tiktokio.cam</a> and Paste the TikTok Copied Video link into the box and hit the <strong>"Download"</strong>.',
 	'how.step3': 'Save TikTok Video',
 	'how.step3text': 'Select the option for tiktok download without watermarks & <strong>"Download"</strong>.',
 
@@ -270,7 +270,7 @@ export const ui = {
   	'md.feature2': 'When you use MusicalDown, you are Downloading a compressed TikTok Video file. Musicaldown supports multiple resolutions, allowing you to Save TikTok Videos in HD, Full HD.',
 	'md.feature3': 'Security is a priority. Since MusicalDown is a web-based TikTok Downloader tool, you don’t need to download any suspicious APKs or browser extensions.',
 	'md.feature4': 'Sometimes, it’s not the video you want to downlaod, but the trending sound. MusicalDown allows you to convert TikTok videos to high-quality MP3 files.',
-	'md.feature5': 'Unlimited and Free <a href="/download-tiktok-video" class="font-semibold text-pink-600 hover:text-pink-800 underline">TikTok Downloads</a> with No Restrictions. You can download as many TikTok videos, audios, slideshows or stories signing up or paying.',
+	'md.feature5': 'Unlimited and Free <a href="/download-tiktok-video/" class="font-semibold text-pink-600 hover:text-pink-800 underline">TikTok Downloads</a> with No Restrictions. You can download as many TikTok videos, audios, slideshows or stories signing up or paying.',
 	'md.feature6': 'Fast, Simple and User-Friendly Interface that process straightforward: Just copy a TikTok Video URL, paste it into the site and download in seconds.',
 	  
 	// How it Works Musically Down
@@ -307,7 +307,7 @@ export const ui = {
     'st.text1': 'SaveTik a reliable way to download TikTok videos. The process to Save Tiktok video makes it seamless and effective. SaveTik is a high-performance TikTok video downloader that offers a excellent, browser-based experience. TikTok Video Download requires no software installation or account registration. Let’s dive into why TikTokio - SaveTik has become the go-to destination for users worldwide.',
 	'st.text2': 'TikTokio with its feater to SavTik provides the fastest, most secure TikTok video downloader web based tool. Using TikTok Save option allows you to get the original quality of any TikTok video. SaveTik is specifically optimized for tik tok saving without the logo, ensuring your downloads look professional and clean.',
 	'st.text3': 'When it comes to Save tiktok solutions, SaveTik TikTok Video Downloader Online offers a streamlined experience to user like: No Watermark Video, Unlike the official TikTok app, our Save Tik tool remove the logo and username from the TikTok Download file.',
-	'st.text4': 'By lightning fast conversion: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - SaveTik TikTok Video Download and tool process links instantly, making us a top-tier Tiktok Video Downloader for power users with cross-platform support Whether you are on an iPhone, Android or PC, you can <a href="/savefrom-download-from-tiktok" >SaveFrom</a> TikTok video content directly to your browser without installing third-party apps.',
+	'st.text4': 'By lightning fast conversion: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - SaveTik TikTok Video Download and tool process links instantly, making us a top-tier Tiktok Video Downloader for power users with cross-platform support Whether you are on an iPhone, Android or PC, you can <a href="/savefrom-download-from-tiktok/" >SaveFrom</a> TikTok video content directly to your browser without installing third-party apps.',
     'st.featureh': 'Features of TikTokio - Save Tiktok video Downloader:', 
 	'st.fth1': 'Unlimited Download', 
 	'st.feature1': 'Download Tik Tok video without any Limit! with Musicaldown Tiktok Video downloader Without Watermark For Free. ',
@@ -362,12 +362,12 @@ export const ui = {
 	'sf.h2_1': ' - TikTok Video Downloads - Quick & Easy TikTok video downloader',
 	'sf.text1': 'TikTokio - SaveFrom is most efficient TikTok video downloader tools for downloading TikTok videos. Savefrom ease of use make it a top choice to save tiktok videos quickly.',
 	'sf.text2': 'SaveFrom lets you to select preferred Tiktok video format, as per your device compatibility. Downloading Tiktok videos for offline viewing is a best solution when internet access is limited or for looking to save on data usage.',
-	'sf.text3': 'SaveFrom offers several benefits to download Tiktok video by making it perior choice for anyone who wants to save TikTok videos 100% Free. Using <a href="/">TikTokio</a> and SaveFrom There is need to pay anything to use SaveFrom. With High-Quality Tiktok Downloads this web tool allows you to download TikTok videos in various qualities.',
+	'sf.text3': 'SaveFrom offers several benefits to download Tiktok video by making it a top choice for anyone who wants to save TikTok videos 100% Free. Using <a href="/">TikTokio</a> and SaveFrom There is no need to pay anything to use SaveFrom. With High-Quality Tiktok Downloads this web tool allows you to download TikTok videos in various qualities.',
 	'sf.featureh': 'Key Features of SaveFrom - TikTok Video Downloader', 
 	'sf.feature1': 'Download TikTok videos without the TikTok watermark. Get clean, high-quality Tiktok video files, perfect for content creators and video editors',
-  	'sf.feature2': 'To get multiple TikTok video download format options like MP4 Video Format with Universal compatibility, MP3 Audio Extraction and Save TikTok sounds and music with <a href="/savefrom-download-from-tiktok" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
+  	'sf.feature2': 'To get multiple TikTok video download format options like MP4 Video Format with Universal compatibility, MP3 Audio Extraction and Save TikTok sounds and music with <a href="/savefrom-download-from-tiktok/" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
     'sf.feature3': 'SaveFrom Instant video processing with No waiting time or queues for quick Tiktok video downloads',
-	'sf.feature4': 'Savefrom is 100% free to use as No account creation needed and No software installation required to <a href="/download-tiktok-video" class="font-semibold text-lime-500 hover:text-lime-800 underline">Download Tiktok video</a>.',
+	'sf.feature4': 'Savefrom is 100% free to use as No account creation needed and No software installation required to <a href="/download-tiktok-video/" class="font-semibold text-lime-500 hover:text-lime-800 underline">Download Tiktok video</a>.',
 	'sf.feature5': 'With a best Cross-Platform Compatibility, SaveFrom is Browser-based tool Works on Windows, Mac, Android, iOS - use Chrome, Firefox, Safari with Mobile-friendly interface',
 	'sf.feature6': 'Tiktok Downloader support Unlimited Downloads, No daily download limits. Download as many TikTok videos as you want upcoming Batch downloading support',
 	'sf.feature7': 'SaveFrom has User-Friendly Interface. Simple copy-paste functionality, One-click download button with Clean, ad-minimal design',
@@ -376,7 +376,7 @@ export const ui = {
   	'sf.howh1': 'Download Watermark Free TikTok Videos with SaveFrom',
   	'sf.howh1text': 'Enjoy a smooth TikTok video downloads on any of device using the fastest SaveFrom - Tiktok video downloader. Download directly from TikTok as SaveFrom does not store any videos, audio, images, songs or story on its servers for user security.',
 
-	'sf.howh2': 'How to Download TikTok Videos Using SaveFrom - Tiktok Downloader Onine',
+	'sf.howh2': 'How to Download TikTok Videos Using SaveFrom - Tiktok Downloader Online',
 	'sf.how2text': 'SaveFrom is a powerful TikTok video downloader online that allows users to save TikTok content directly to their devices. Whether you want to download TikTok videos without watermark or save TikTok MP4 files, SaveFrom is a seamless solution.',
 	'sf.find': 'Find & Copy Video Link',
 	'sf.paste': 'Paste the TikTok Video URL',
@@ -384,7 +384,7 @@ export const ui = {
 	'sf.save': 'Save the Video - File downloads directly to your device', 
 
 	'sfhow.step1': 'Open the TikTok app, TikTok lite or the tiktok.com site in browser. Find the TikTok video. To copy the Video URL, click the <strong class="text-green-600 hover:text-green-800">"Share"</strong> icon in the lower right corner and click <strong class="text-green-600 hover:text-green-800">"Copy Link."</strong>',
-	'sfhow.step2': 'Visit "<a href="/savefrom-download-from-tiktok" class="font-semibold text-green-600 hover:text-lime-600 underline">SaveFrom TikTok video downloader</a>". Paste the copied link into SaveFrom and click <strong class="text-green-600 hover:text-green-800">"Download."</strong>',
+	'sfhow.step2': 'Visit "<a href="/savefrom-download-from-tiktok/" class="font-semibold text-green-600 hover:text-lime-600 underline">SaveFrom TikTok video downloader</a>". Paste the copied link into SaveFrom and click <strong class="text-green-600 hover:text-green-800">"Download."</strong>',
 	'sfhow.step3': 'Select Server to download or Save TikTok video. You can pick to download TikTok Video with or without a watermark to save the file. Click the <strong class="text-green-600 hover:text-green-800">"Download"</strong> button.',
 	'sfhow.step4': 'Save TikTok watermark-free video or image to your device and Enjoy',
 	
@@ -393,9 +393,9 @@ export const ui = {
 	'sf.q1': 'Can I download TikTok videos with the original audio intact using SaveFrom?',
 	'sf.ans1': 'Yes! SaveFrom downloads TikTok videos with their original audio included, preserving the full viewing and listening experience without any modifications.',
 	'sf.q2': 'Does SaveFrom support downloading TikTok videos in MP4 format only, or are other formats available?',
-	'sf.ans2': 'SaveFrom supports multiple formats including MP4, WEBM and 3GP, depending on the browser and device you are using. TikTok to MP4 is the most commonly offered and widely compatible format.',
+	'sf.ans2': 'SaveFrom supports multiple formats including MP4 / MP3, depending on the browser and device you are using. TikTok to MP4 is the most commonly offered and widely compatible format.',
 	'sf.q3': 'Is it possible to download TikTok videos directly from the mobile browser without installing an app?',
-	'sf.ans3': 'Absolutely. Users can download TikTok videos directly both Android and iPhone  through their mobile browsers (like Chrome or Safari) by pasting the video URL into SaveFrom.net—no app installation required.',
+	'sf.ans3': 'Absolutely. Users can download TikTok videos directly both Android and iPhone  through their mobile browsers (like Chrome or Safari) by pasting the video URL into TikTokio—no app installation required. TikTokio is an independent tool and is not affiliated with SaveFrom.',
 	'sf.q4': 'Will using SaveFrom to download TikTok videos violate TikTok’s terms of service?',
 	'sf.ans4': 'SaveFrom provides a web based TikTok downloader tool for personal offline use, users should review TikTok’s terms of service and respect copyright. SaveFrom does not host or redistribute content—it only facilitates direct downloads from TikTok’s servers.',
 	'sf.q5': 'Do I need to create an account or log in to download TikTok videos with SaveFrom?',
@@ -503,13 +503,13 @@ export const ui = {
 
 	// ===== English homepage (/) only: home.* keys used by home-*.astro components =====
 	'home.meta.title': 'TikTokio: TikTok Video, MP3 & Photo Downloader No Watermark',
-	'home.meta.description': 'TikTokio (tiktokio.cam) saves TikTok videos, MP3 audio and photo slideshows without watermark. Free, no app, no login. Works on iPhone, Android and PC.',
+	'home.meta.description': 'TikTokio [tiktokio.cam] often downloads TikTok videos without watermark in MP4 format. Paste the TikTok Video link into TikTokio video downloader and Download.',
 	'home.meta.keywords': 'tiktokio, tiktokio.cam, tiktok downloader, tiktok video downloader, tiktok photo downloader, tiktok mp3, download tiktok without watermark',
 	'home.main.hero.title': 'TikTokio: Free TikTok Video, MP3 & Photo Downloader',
 	'home.main.hero.subtitle': 'Paste a TikTok link to save videos, MP3 audio or photos without watermark. Works in your browser at tiktokio.cam: no app, no account.',
 	'home.main.title': 'TikTokio',
 	'home.main.h2': '– What It Is and How It Works',
-	'home.tiktokio.para1': 'TikTokio (also written Tiktokio) is a free online TikTok downloader. You paste the link of a public TikTok post at tiktokio.cam and choose what to save: the video as MP4 without the watermark, only the sound as MP3, or the pictures from a photo slideshow. <a href="https://tik-tokio.net/" class="font-semibold text-blue-800 hover:text-orange-600 underline">TikTokio</a> runs in your browser on a phone, tablet or computer, so there is nothing to install and no account to create. This page walks through every step, explains the difference between the formats, shows where to find your files on iPhone and Android and covers what to do when a download fails on <a href="https://movieboxdownload.com.pk/" class="font-semibold text-blue-800 hover:text-orange-600 underline">Moviebox</a>.',
+	'home.tiktokio.para1': 'TikTokio (also written Tiktokio) is a free online TikTok downloader. You paste the link of a public TikTok post at tiktokio.cam and choose what to save: the video as MP4 without the watermark, only the sound as MP3, or the pictures from a photo slideshow. TikTokio runs in your browser on a phone, tablet or computer, so there is nothing to install and no account to create. This page walks through every step, explains the difference between the formats, shows where to find your files on iPhone and Android and covers what to do when a download fails.',
 	'home.why.h2': 'Why the Built-in Save Button Isn’t Enough to Download TikTok Video',
 	'home.main.ftur': 'When you use TikTok’s own Save video option, the app stamps a moving TikTok logo and the creator’s username on top of the clip. That is fine for casual viewing, but it gets in the way when you want to edit the video, show it in a class, or keep a clean offline copy. The copy you get from TikTokio comes without that overlay logo and username.',
 	'home.pgfeatures.paraleft2': 'Two things are worth knowing. First, if the creator added their own text, stickers or logo while editing, those stay, because they are part of the video itself. Second, sharpness depends on the quality that was uploaded and on the version TikTok makes available. A downloader cannot improve a clip that was blurry to begin with.',
@@ -572,8 +572,8 @@ export const ui = {
 	'home.guide.photo.html': '<p>Not every TikTok post is a video. Photo mode posts show a set of pictures that you swipe through, often with music. To save them, copy the link of the post exactly as you would for a video, paste it into TikTokio and press Download. When the post is public and supported, the pictures are listed so you can save them, and the music can be saved separately as MP3. You can also go straight to the <a href="/tiktok-photo-downloader/" class="font-semibold text-blue-800 hover:text-orange-600 underline">TikTok photo downloader</a> page.</p><p lang="vi">Bạn muốn tải ảnh TikTok? Dán liên kết của bài đăng công khai vào TikTokio để tải video không logo và lưu ảnh từ slideshow. Xem <a href="/vi/" class="font-semibold text-blue-800 hover:text-orange-600 underline">phiên bản tiếng Việt</a> để có hướng dẫn chi tiết.</p>',
 	'home.guide.format.h2': 'MP4, MP3 or Photos: Which Should You Choose?',
 	'home.guide.format.html': '<p><strong>MP4</strong> is a video with sound. Choose it when you want to watch the clip again, send it to a friend or use it in your own edit. <strong>MP3</strong> is sound only, with no picture, which suits a song, a voice-over or a sound effect. <strong>Photos</strong> apply to slideshow posts, where each picture is its own file.</p><p>File size is the practical difference. An MP3 is usually much smaller, so it is lighter on mobile data and quicker to save on a weak signal. An MP4 is larger, especially for a long clip. If your data is limited, download videos over Wi-Fi.</p>',
-	'home.guide.spelling.h2': 'Looking for TikTokio? Common Spellings and the Right Address',
-	'home.guide.spelling.html': '<p>The name is written <strong>TikTokio</strong> and the official address is <strong>tiktokio.cam</strong>. Note the ending: <strong>.cam</strong>, not .com or .come. People often type it differently, for example tiktokio .cam, tiktokio. cam, tik tokio.cam, tiktok io.cam, tiktok kio cam, tiktokio com, tiktokio.come, tiktoko.come, tiktokiocom, tiktokio. com, tiktokio net, tik tokio, tiktok kio, tiktok io, tik tok kio, tiktok tokio, tik tokyo, tiktokioo, tiktokkio, tiktokokio, tiktoktokio, tiktoktio, tiktokiyo, tiktokoi, tiktokoio, tiktoko, tiktoio, tiktkio, tikokio, tiktikio, titikkio, ticktokio, toktokio, tiktakio or tiltokio. If you arrived here after one of those searches, you are in the right place. Bookmark tiktokio.cam or add it to your phone’s home screen so you do not have to search for it again.</p>',
+	'home.guide.spelling.h2': 'The Official TikTokio Address',
+	'home.guide.spelling.html': '<p>TikTokio’s official address is <strong>tiktokio.cam</strong>. Check that it ends in .cam before you paste a link.</p>',
 	'home.guide.trouble.h2': 'Why a TikTok Download Fails and How to Fix It',
 	'home.guide.trouble.html': '<ul><li><strong>The video is private or removed.</strong> Open the link in TikTok or a browser. If you cannot see it, a downloader cannot get it either.</li><li><strong>The link is wrong or cut off.</strong> Copy it again with Share and Copy Link, and make sure there is no extra space at the start or end.</li><li><strong>You pasted a profile link.</strong> The link of one specific video is needed, not a whole account.</li><li><strong>The connection is weak or Data Saver is on.</strong> Try Wi-Fi or turn Data Saver off.</li><li><strong>An ad blocker or browser setting is in the way.</strong> Refresh the page or pause the blocker for this site.</li><li><strong>Browser trouble.</strong> Use Safari on iPhone and Chrome on Android, or try a private window.</li><li><strong>TikTok changed something.</strong> TikTok updates its system from time to time, and downloaders can stop working for a short while. Try again later.</li></ul><p>If nothing works, <a href="/contact/" class="font-semibold text-blue-800 hover:text-orange-600 underline">contact us</a> and send the video link, your device and your browser.</p>',
 	'home.guide.apk.h2': 'Is There a TikTokio App or APK?',
@@ -591,6 +591,37 @@ export const ui = {
   },
 
 vi: {
+	"home.main.title": "TikTokio",
+	"home.main.h2": "– Là gì và hoạt động thế nào?",
+	"home.tiktokio.para1": "TikTokio là công cụ tải video TikTok trực tuyến miễn phí. Bạn dán liên kết của một bài đăng công khai tại tiktokio.cam rồi chọn nội dung cần lưu: video MP4 không logo (không watermark), âm thanh MP3 hoặc ảnh trong bài đăng dạng trình chiếu. TikTokio chạy ngay trên trình duyệt của điện thoại, máy tính bảng và máy tính, nên bạn không cần cài đặt hay tạo tài khoản.",
+	"home.why.h2": "Vì sao nút lưu có sẵn của TikTok chưa đủ?",
+	"home.main.ftur": "Khi bạn dùng tùy chọn Lưu video của TikTok, ứng dụng sẽ chèn logo TikTok chuyển động và tên người đăng lên video. Điều này gây vướng khi bạn muốn chỉnh sửa, trình chiếu trong lớp học hoặc giữ một bản sạch để xem ngoại tuyến. Bản tải từ TikTokio không có lớp logo và tên người dùng đó.",
+	"home.pgfeatures.paraleft2": "Có hai điều nên biết. Thứ nhất, chữ, nhãn dán hoặc logo do người đăng tự thêm khi dựng video vẫn còn, vì đó là một phần của video. Thứ hai, độ nét phụ thuộc vào chất lượng được tải lên và phiên bản TikTok cung cấp. Công cụ tải không thể làm rõ một video vốn đã mờ.",
+	"home.how.works_h2": "– Cách tải video TikTok không logo",
+	"home.main.popular_text": "Chỉ cần ba bước, thường chưa đến một phút với kết nối bình thường. Bạn cần liên kết của đúng video, không phải trang cá nhân hay hashtag. Bạn cũng có thể bắt đầu từ trang <a href=\"/vi/tiktok-video-downloader/\" class=\"font-semibold text-blue-800 hover:text-orange-600 underline\">trình tải video TikTok</a> hoặc <a href=\"/vi/download-tiktok-video/\" class=\"font-semibold text-blue-800 hover:text-orange-600 underline\">tải video TikTok</a>.",
+	"home.how.step1": "Sao chép liên kết video",
+	"home.how.step1text": "Trong ứng dụng TikTok, mở video, chạm <strong>Chia sẻ</strong> rồi chọn <strong>Sao chép liên kết</strong>. Liên kết thường bắt đầu bằng vm.tiktok.com hoặc vt.tiktok.com, hay có dạng tiktok.com/@username/video/…",
+	"home.how.step2": "Dán vào TikTokio",
+	"home.how.step2text": "Mở <a href=\"/vi/\" class=\"font-semibold text-blue-800 hover:text-orange-600 underline\">tiktokio.cam</a>, nhấn giữ vào ô nhập, chọn <strong>Dán</strong> (Ctrl+V trên máy tính) rồi nhấn nút tải xuống.",
+	"home.how.step3": "Chọn định dạng và lưu",
+	"home.how.step3text": "Sau vài giây, các tùy chọn sẽ hiện ra. Chọn <strong>MP4 không watermark</strong> để lưu video hoặc <strong>MP3</strong> để chỉ lấy âm thanh, rồi chạm vào nút tải xuống.",
+	"home.main.hkf1": "Bạn làm được gì với",
+	"home.main.hkf2": "– Tải video, MP3 và ảnh",
+	"home.main.feature_text": "Đây là sáu lợi ích được dùng nhiều nhất của TikTokio.",
+	"home.main.popular_heading1": "Video không logo",
+	"home.main.heading1_text": "Lưu video TikTok công khai ở định dạng MP4, không có logo TikTok hay tên người dùng. Chữ và nhãn dán của người đăng vẫn còn.",
+	"home.main.popular_heading2": "Tải nhạc TikTok MP3",
+	"home.main.heading2_text": "Chỉ tách âm thanh để giữ lại bài hát, lời thuyết minh hoặc hiệu ứng âm thanh.",
+	"home.main.popular_heading3": "Ảnh và trình chiếu",
+	"home.main.heading3_text": "Dán liên kết bài đăng ảnh công khai để lưu từng ảnh, giống như tải video.",
+	"home.main.popular_heading4": "Không tài khoản, không ứng dụng",
+	"home.main.heading4_text": "Chỉ cần dán và tải. TikTokio không bao giờ hỏi mật khẩu TikTok và không yêu cầu cài APK.",
+	"home.main.popular_heading5": "iPhone, Android và PC",
+	"home.main.heading5_text": "Dùng Safari trên iPhone, Chrome trên Android hoặc trình duyệt hiện đại bất kỳ trên máy tính.",
+	"home.main.popular_heading6": "Miễn phí",
+	"home.main.heading6_text": "Không phí, không đăng ký gói. Mở trang, dán liên kết và tải bất cứ khi nào bạn cần.",
+	"home.main.hero.title": "TikTokio: Tải video TikTok không logo, MP3 và ảnh",
+	"home.main.hero.subtitle": "Dán liên kết TikTok để lưu video, âm thanh MP3 hoặc ảnh không watermark. Dùng ngay trên trình duyệt tại tiktokio.cam: không cần ứng dụng hay tài khoản.",
 // Main Site metadata
 'site.title': 'TikTokio – Trình Tải Video TikTok Không Watermark',
 'site.description': 'TikTokio giúp bạn tải video TikTok không có watermark với chất lượng HD đầy đủ. Lưu video MP4 hoặc âm thanh MP3 chỉ trong vài giây.',
@@ -728,7 +759,7 @@ vi: {
 'tvd.how1': 'Sao chép liên kết video TikTok',
 'tvd.how1text': 'Mở ứng dụng TikTok, TikTok Lite hoặc Website và sao chép liên kết video bạn muốn tải xuống.',
 'tvd.how2': 'Dán URL video TikTok',
-'tvd.how2text': 'Dán liên kết video TikTok đã sao chép vào trường nhập của trình tải TikTok <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+'tvd.how2text': 'Dán liên kết video TikTok đã sao chép vào trường nhập của trình tải TikTok <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 'tvd.how3': 'Tải video TikTok',
 'tvd.how3text': 'Sau khi xử lý để truy xuất Các Video. Nhấp "Tải xuống" để nhận video Tiktok yêu thích của bạn và lưu video vào thiết bị trong vài giây.',
 'dtv.th2': 'TikTokio - Tải video TikTok không watermark chỉ trong vài giây',
@@ -741,7 +772,7 @@ vi: {
 'dtv.how2': 'Truy cập TikTokio',
 'dtv.how2ntext': 'Truy cập <a href="/">TikTokio</a> bằng trình duyệt web ưa thích của bạn (Chrome, Safari, Firefox hoặc Edge).',
 'dtv.how3': 'Dán URL video',
-'dtv.how3paste': 'Dán liên kết vào hộp nhập của Trình tải TikTok TikTokio <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+'dtv.how3paste': 'Dán liên kết vào hộp nhập của Trình tải TikTok TikTokio <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 'dtv.how4': 'Tải video TikTok',
 'dtv.how4text': 'Sau khi xử lý, TikTokio sẽ truy xuất video TikTok. Nhấp <strong>"Tải xuống"</strong> để Tải video Tiktok yêu thích của bạn và Lưu video TikTok vào thiết bị trong vài giây.',
 'main.down_button': 'Thử Trình tải video Tiktok ngay',
@@ -755,7 +786,7 @@ vi: {
 'how.step1': 'Sao chép liên kết video TikTok',
 'how.step1text': 'Mở ứng dụng hoặc website TikTok và Tìm rồi sao chép liên kết video TikTok bằng cách nhấn <strong>"Chia sẻ"</strong> và <strong>"Sao chép Liên kết"</strong>.',
 'how.step2': 'Dán và Xử lý',
-'how.step2text': 'Mở TikTokio <a href="/" class="hover:text-white underline">[https://tiktokio.cam]</a> và Dán liên kết video TikTok đã sao chép vào hộp và nhấn <strong>"Tải xuống"</strong>.',
+'how.step2text': 'Mở TikTokio <a href="/" class="hover:text-white underline">tiktokio.cam</a> và Dán liên kết video TikTok đã sao chép vào hộp và nhấn <strong>"Tải xuống"</strong>.',
 'how.step3': 'Lưu video TikTok',
 'how.step3text': 'Chọn tùy chọn tải tiktok không watermark & <strong>"Tải xuống"</strong>.',
 // Main FAQ section
@@ -784,7 +815,7 @@ vi: {
 'md.feature2': 'Khi bạn sử dụng MusicalDown, bạn đang Tải xuống một tệp video TikTok đã được nén. Musicaldown hỗ trợ nhiều độ phân giải, cho phép bạn Lưu video TikTok chất lượng HD, Full HD.',
 'md.feature3': 'Bảo mật là ưu tiên hàng đầu. Vì MusicalDown là công cụ tải TikTok dựa trên web, bạn không cần tải xuống bất kỳ APK đáng ngờ nào hoặc tiện ích mở rộng trình duyệt.',
 'md.feature4': 'Đôi khi, điều bạn muốn tải xuống không phải là video mà là âm thanh thịnh hành. MusicalDown cho phép bạn chuyển đổi video TikTok thành tệp MP3 chất lượng cao.',
-'md.feature5': 'Không giới hạn và Miễn phí <a href="/download-tiktok-video" class="font-semibold text-pink-600 hover:text-pink-800 underline">Tải TikTok</a> không Hạn chế. Bạn có thể tải bao nhiêu video TikTok, âm thanh, slideshow hoặc story tùy thích mà không cần đăng ký hoặc thanh toán.',
+'md.feature5': 'Không giới hạn và Miễn phí <a href="/download-tiktok-video/" class="font-semibold text-pink-600 hover:text-pink-800 underline">Tải TikTok</a> không Hạn chế. Bạn có thể tải bao nhiêu video TikTok, âm thanh, slideshow hoặc story tùy thích mà không cần đăng ký hoặc thanh toán.',
 'md.feature6': 'Giao diện Nhanh chóng, Đơn giản và Thân thiện với Người dùng xử lý đơn giản: Chỉ cần sao chép URL video TikTok, dán vào trang web và tải xuống trong vài giây.',
 // How it Works Musically Down
 'md.howh2': 'MusicalDown - Cách tải video TikTok không watermark',
@@ -816,7 +847,7 @@ vi: {
 'st.text1': 'SaveTik là cách đáng tin cậy để tải video TikTok. Quy trình Lưu video tiktok khiến nó trở nên liền mạch và hiệu quả. SaveTik là trình tải video TikTok hiệu suất cao mang lại trải nghiệm xuất sắc dựa trên trình duyệt. Tải video TikTok không yêu cầu cài đặt phần mềm hoặc đăng ký tài khoản. Hãy cùng khám phá lý do TikTokio - SaveTik đã trở thành điểm đến được lựa chọn hàng đầu cho người dùng trên toàn thế giới.',
 'st.text2': 'TikTokio với tính năng SavTik của nó cung cấp công cụ tải video TikTok dựa trên web nhanh nhất và an toàn nhất. Sử dụng tùy chọn Lưu TikTok cho phép bạn nhận được chất lượng gốc của bất kỳ video TikTok nào. SaveTik được tối ưu hóa đặc biệt cho việc lưu tik tok không có logo, đảm bảo các bản tải xuống của bạn trông chuyên nghiệp và sạch sẽ.',
 'st.text3': 'Khi nói đến giải pháp Lưu tiktok, Trình tải video TikTok trực tuyến SaveTik TikTok cung cấp trải nghiệm được đơn giản hóa cho người dùng như: Video Không Watermark, Không giống như ứng dụng TikTok chính thức, công cụ Lưu Tik của chúng tôi xóa logo và tên người dùng khỏi tệp Tải TikTok.',
-'st.text4': 'Với việc chuyển đổi nhanh như chớp: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - Công cụ Tải video TikTok và SaveTik xử lý liên kết ngay lập tức, khiến chúng tôi trở thành trình tải video tiktok hàng đầu cho người dùng chuyên nghiệp với hỗ trợ đa nền tảng. Dù bạn đang dùng iPhone, Android hay PC, bạn có thể <a href="/savefrom-download-from-tiktok" >SaveFrom</a> nội dung video TikTok trực tiếp vào trình duyệt của mình mà không cần cài đặt ứng dụng của bên thứ ba.',
+'st.text4': 'Với việc chuyển đổi nhanh như chớp: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - Công cụ Tải video TikTok và SaveTik xử lý liên kết ngay lập tức, khiến chúng tôi trở thành trình tải video tiktok hàng đầu cho người dùng chuyên nghiệp với hỗ trợ đa nền tảng. Dù bạn đang dùng iPhone, Android hay PC, bạn có thể <a href="/savefrom-download-from-tiktok/" >SaveFrom</a> nội dung video TikTok trực tiếp vào trình duyệt của mình mà không cần cài đặt ứng dụng của bên thứ ba.',
 'st.featureh': 'Tính năng của TikTokio - Trình tải video Lưu Tiktok:',
 'st.fth1': 'Tải xuống không giới hạn',
 'st.feature1': 'Tải video Tik Tok không Giới hạn! với trình tải video tiktok Musicaldown Không Watermark Miễn phí. ',
@@ -867,9 +898,9 @@ vi: {
 'sf.text3': 'SaveFrom mang lại nhiều lợi ích để tải video tiktok bằng cách khiến nó trở thành lựa chọn ưu việt cho bất kỳ ai muốn lưu video TikTok 100% Miễn phí. Sử dụng <a href="/">TikTokio</a> và SaveFrom, bạn không cần trả bất kỳ khoản phí nào để sử dụng SaveFrom. Với Tải Tiktok Chất lượng Cao, công cụ web này cho phép bạn tải video TikTok ở nhiều chất lượng khác nhau.',
 'sf.featureh': 'Tính năng nổi bật của SaveFrom - Trình tải video TikTok',
 'sf.feature1': 'Tải video TikTok không có watermark TikTok. Nhận tệp video tiktok sạch, chất lượng cao, hoàn hảo cho người sáng tạo nội dung và biên tập viên video',
-'sf.feature2': 'Để có nhiều tùy chọn tải video TikTok như Định dạng Video MP4 với khả năng tương thích phổ quát, Trích xuất Âm thanh MP3 và Lưu âm thanh và nhạc TikTok với <a href="/savefrom-download-from-tiktok" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
+'sf.feature2': 'Để có nhiều tùy chọn tải video TikTok như Định dạng Video MP4 với khả năng tương thích phổ quát, Trích xuất Âm thanh MP3 và Lưu âm thanh và nhạc TikTok với <a href="/savefrom-download-from-tiktok/" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
 'sf.feature3': 'Xử lý video tức thì của SaveFrom mà Không có thời gian chờ hoặc hàng đợi để tải video tiktok nhanh chóng',
-'sf.feature4': 'Savefrom 100% miễn phí để sử dụng vì Không cần tạo tài khoản và Không cần cài đặt phần mềm để <a href="/download-tiktok-video" class="font-semibold text-lime-500 hover:text-lime-800 underline">Tải video tiktok</a>.',
+'sf.feature4': 'Savefrom 100% miễn phí để sử dụng vì Không cần tạo tài khoản và Không cần cài đặt phần mềm để <a href="/download-tiktok-video/" class="font-semibold text-lime-500 hover:text-lime-800 underline">Tải video tiktok</a>.',
 'sf.feature5': 'Với khả năng Tương thích Đa nền tảng tốt nhất, SaveFrom là công cụ dựa trên trình duyệt Hoạt động trên Windows, Mac, Android, iOS - sử dụng Chrome, Firefox, Safari với giao diện thân thiện với thiết bị di động',
 'sf.feature6': 'Trình tải Tiktok hỗ trợ Tải xuống Không giới hạn, Không có giới hạn tải hàng ngày. Tải bao nhiêu video TikTok tùy thích sắp tới hỗ trợ tải hàng loạt',
 'sf.feature7': 'SaveFrom có Giao diện Thân thiện với Người dùng. Chức năng sao chép-dán đơn giản, Nút tải xuống một cú nhấp chuột với Thiết kế sạch, tối thiểu quảng cáo',
@@ -883,7 +914,7 @@ vi: {
 'sf.download': 'Chọn & Nhấp Tải xuống',
 'sf.save': 'Lưu Video - Tệp tải trực tiếp vào thiết bị của bạn',
 'sfhow.step1': 'Mở ứng dụng TikTok, TikTok lite hoặc trang tiktok.com trong trình duyệt. Tìm video TikTok. Để sao chép URL Video, nhấp vào biểu tượng <strong class="text-green-600 hover:text-green-800">"Chia sẻ"</strong> ở góc dưới bên phải và nhấp <strong class="text-green-600 hover:text-green-800">"Sao chép Liên kết."</strong>',
-'sfhow.step2': 'Truy cập "<a href="/savefrom-download-from-tiktok" class="font-semibold text-green-600 hover:text-lime-600 underline">Trình tải video TikTok SaveFrom</a>". Dán liên kết đã sao chép vào SaveFrom và nhấp <strong class="text-green-600 hover:text-green-800">"Tải xuống."</strong>',
+'sfhow.step2': 'Truy cập "<a href="/savefrom-download-from-tiktok/" class="font-semibold text-green-600 hover:text-lime-600 underline">Trình tải video TikTok SaveFrom</a>". Dán liên kết đã sao chép vào SaveFrom và nhấp <strong class="text-green-600 hover:text-green-800">"Tải xuống."</strong>',
 'sfhow.step3': 'Chọn Máy chủ để tải hoặc Lưu video TikTok. Bạn có thể chọn tải video TikTok có hoặc không có watermark để lưu tệp. Nhấp vào nút <strong class="text-green-600 hover:text-green-800">"Tải xuống"</strong>.',
 'sfhow.step4': 'Lưu video TikTok không watermark hoặc hình ảnh vào thiết bị của bạn và Tận hưởng',
 // FAQs SaveFrom
@@ -891,9 +922,9 @@ vi: {
 'sf.q1': 'Tôi có thể tải video TikTok với âm thanh gốc còn nguyên vẹn bằng SaveFrom không?',
 'sf.ans1': 'Có! SaveFrom tải video TikTok với âm thanh gốc được bao gồm, giữ nguyên trải nghiệm xem và nghe đầy đủ mà không có bất kỳ sửa đổi nào.',
 'sf.q2': 'SaveFrom có chỉ hỗ trợ tải video TikTok định dạng MP4 hay có các định dạng khác không?',
-'sf.ans2': 'SaveFrom hỗ trợ nhiều định dạng bao gồm MP4, WEBM và 3GP, tùy thuộc vào trình duyệt và thiết bị bạn đang sử dụng. TikTok sang MP4 là định dạng được cung cấp phổ biến nhất và tương thích rộng rãi nhất.',
+'sf.ans2': 'SaveFrom hỗ trợ nhiều định dạng bao gồm MP4 / MP3, tùy thuộc vào trình duyệt và thiết bị bạn đang sử dụng. TikTok sang MP4 là định dạng được cung cấp phổ biến nhất và tương thích rộng rãi nhất.',
 'sf.q3': 'Có thể tải video TikTok trực tiếp từ trình duyệt di động mà không cần cài đặt ứng dụng không?',
-'sf.ans3': 'Chắc chắn. Người dùng có thể tải video TikTok trực tiếp trên cả Android và iPhone thông qua trình duyệt di động của họ (như Chrome hoặc Safari) bằng cách dán URL video vào SaveFrom.net—không cần cài đặt ứng dụng.',
+'sf.ans3': 'Chắc chắn. Người dùng có thể tải video TikTok trực tiếp trên cả Android và iPhone thông qua trình duyệt di động của họ (như Chrome hoặc Safari) bằng cách dán URL video vào TikTokio—không cần cài đặt ứng dụng.',
 'sf.q4': 'Việc sử dụng SaveFrom để tải video TikTok có vi phạm điều khoản dịch vụ của TikTok không?',
 'sf.ans4': 'SaveFrom cung cấp công cụ tải TikTok dựa trên web cho mục đích sử dụng ngoại tuyến cá nhân, người dùng nên xem lại điều khoản dịch vụ của TikTok và tôn trọng bản quyền. SaveFrom không lưu trữ hoặc phân phối lại nội dung—nó chỉ hỗ trợ tải xuống trực tiếp từ máy chủ của TikTok.',
 'sf.q5': 'Tôi có cần tạo tài khoản hoặc đăng nhập để tải video TikTok bằng SaveFrom không?',
@@ -1134,7 +1165,7 @@ it: {
 'tvd.how1': 'Copia il Link del Video TikTok',
 'tvd.how1text': 'Apri l\'app TikTok, TikTok Lite o il sito web e copia il link del video che vuoi scaricare.',
 'tvd.how2': 'Incolla l\'URL del Video TikTok',
-'tvd.how2text': 'Incolla il link del video TikTok copiato nel campo di input del nostro scaricatore TikTok <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+'tvd.how2text': 'Incolla il link del video TikTok copiato nel campo di input del nostro scaricatore TikTok <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 'tvd.how3': 'Scarica il Video TikTok',
 'tvd.how3text': 'Dopo l\'elaborazione per recuperare i video. Clicca "Scarica" per ottenere il tuo video Tiktok preferito e salva il video sul tuo dispositivo in pochi secondi.',
 'dtv.th2': 'TikTokio - Scarica Video TikTok Senza Watermark in Secondi',
@@ -1147,7 +1178,7 @@ it: {
 'dtv.how2': 'Visita TikTokio',
 'dtv.how2ntext': 'Vai su <a href="/">TikTokio</a> usando il tuo browser preferito (Chrome, Safari, Firefox o Edge).',
 'dtv.how3': 'Incolla l\'URL del Video',
-'dtv.how3paste': 'Incolla il link nella casella di input dello Scaricatore TikTok <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+'dtv.how3paste': 'Incolla il link nella casella di input dello Scaricatore TikTok <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 'dtv.how4': 'Scarica il Video TikTok',
 'dtv.how4text': 'Dopo l\'elaborazione, TikTokio recupererà i video TikTok. Clicca <strong>"Scarica"</strong> per scaricare il tuo video Tiktok preferito e salvare il video TikTok sul tuo dispositivo in pochi secondi.',
 'main.down_button': 'Prova Subito lo Scaricatore Video Tiktok',
@@ -1163,7 +1194,7 @@ it: {
 'how.step1': 'Copia il Link del Video TikTok',
 'how.step1text': 'Apri l\'app o il sito web TikTok e trova il link del video TikTok da copiare toccando <strong>"Condividi"</strong> e <strong>"Copia Link"</strong>.',
 'how.step2': 'Incolla ed Elabora',
-'how.step2text': 'Apri TikTokio <a href="/" class="hover:text-white underline">[https://tiktokio.cam]</a> e incolla il link del video TikTok copiato nella casella e premi <strong>"Scarica"</strong>.',
+'how.step2text': 'Apri TikTokio <a href="/" class="hover:text-white underline">tiktokio.cam</a> e incolla il link del video TikTok copiato nella casella e premi <strong>"Scarica"</strong>.',
 'how.step3': 'Salva il Video TikTok',
 'how.step3text': 'Seleziona l\'opzione per il download tiktok senza watermark e clicca <strong>"Scarica"</strong>.',
 
@@ -1194,7 +1225,7 @@ it: {
 'md.feature2': 'Quando usi MusicalDown, stai scaricando un file video TikTok compresso. Musicaldown supporta più risoluzioni, permettendoti di salvare video TikTok in HD, Full HD.',
 'md.feature3': 'La sicurezza è una priorità. Poiché MusicalDown è uno strumento scaricatore TikTok basato su web, non devi scaricare APK sospetti o estensioni per browser.',
 'md.feature4': 'A volte non è il video che vuoi scaricare, ma il suono di tendenza. MusicalDown ti permette di convertire video TikTok in file MP3 di alta qualità.',
-'md.feature5': 'Download TikTok Illimitati e Gratuiti <a href="/download-tiktok-video" class="font-semibold text-pink-600 hover:text-pink-800 underline">senza Restrizioni</a>. Puoi scaricare quanti video, audio, slideshow o storie TikTok desideri senza registrazione o pagamento.',
+'md.feature5': 'Download TikTok Illimitati e Gratuiti <a href="/download-tiktok-video/" class="font-semibold text-pink-600 hover:text-pink-800 underline">senza Restrizioni</a>. Puoi scaricare quanti video, audio, slideshow o storie TikTok desideri senza registrazione o pagamento.',
 'md.feature6': 'Interfaccia Veloce, Semplice e User-Friendly che elabora in modo diretto: copia semplicemente l\'URL di un video TikTok, incollalo nel sito e scarica in pochi secondi.',
 
 // How it Works Musically Down
@@ -1229,7 +1260,7 @@ it: {
 'st.text1': 'SaveTik è un modo affidabile per scaricare video TikTok. Il processo per Salvare video Tiktok lo rende fluido ed efficace. SaveTik è uno scaricatore video TikTok ad alte prestazioni che offre un\'eccellente esperienza basata su browser. Il Download Video TikTok non richiede installazione di software né registrazione di account. Scopriamo perché TikTokio - SaveTik è diventato la destinazione preferita dagli utenti in tutto il mondo.',
 'st.text2': 'TikTokio con la sua funzione SavTik offre lo strumento web per scaricare video TikTok più veloce e sicuro. L\'opzione TikTok Save ti permette di ottenere la qualità originale di qualsiasi video TikTok. SaveTik è specificamente ottimizzato per il salvataggio tik tok senza il logo, assicurando che i tuoi download abbiano un aspetto professionale e pulito.',
 'st.text3': 'Quando si tratta di soluzioni per Salvare tiktok, lo Scaricatore Video TikTok Online SaveTik offre un\'esperienza semplificata agli utenti come: Video Senza Watermark, a differenza dell\'app ufficiale TikTok, il nostro strumento Salva Tik rimuove il logo e il nome utente dal file di download TikTok.',
-'st.text4': 'Grazie all\'elaborazione fulminea: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - SaveTik elabora istantaneamente i link, rendendoci uno scaricatore video Tiktok di alto livello per utenti esperti con supporto multipiattaforma. Che tu sia su iPhone, Android o PC, puoi <a href="/savefrom-download-from-tiktok" >Salvare Da</a> contenuti TikTok video direttamente nel tuo browser senza installare app di terze parti.',
+'st.text4': 'Grazie all\'elaborazione fulminea: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - SaveTik elabora istantaneamente i link, rendendoci uno scaricatore video Tiktok di alto livello per utenti esperti con supporto multipiattaforma. Che tu sia su iPhone, Android o PC, puoi <a href="/savefrom-download-from-tiktok/" >Salvare Da</a> contenuti TikTok video direttamente nel tuo browser senza installare app di terze parti.',
 'st.featureh': 'Funzionalità di TikTokio - Scaricatore Video per Salvare Tiktok:',
 'st.fth1': 'Download Illimitati',
 'st.feature1': 'Scarica video Tik Tok senza alcun Limite! con lo scaricatore video Tiktok Musicaldown Senza Watermark Gratuitamente. ',
@@ -1283,9 +1314,9 @@ it: {
 'sf.text3': 'SaveFrom offre numerosi vantaggi per scaricare video Tiktok rendendolo la scelta migliore per chiunque voglia salvare video TikTok al 100% Gratuitamente. Usando <a href="/">TikTokio</a> e SaveFrom non devi pagare nulla per usare SaveFrom. Con Download Tiktok di Alta Qualità, questo strumento web ti permette di scaricare video TikTok in varie qualità.',
 'sf.featureh': 'Funzionalità Principali di SaveFrom - Scaricatore Video TikTok',
 'sf.feature1': 'Scarica video TikTok senza il watermark TikTok. Ottieni file video Tiktok puliti e di alta qualità, perfetti per creator di contenuti e editor video',
-'sf.feature2': 'Per ottenere più opzioni di formato download video TikTok come Formato Video MP4 con compatibilità universale, Estrazione Audio MP3 e Salva suoni e musica TikTok con <a href="/savefrom-download-from-tiktok" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
+'sf.feature2': 'Per ottenere più opzioni di formato download video TikTok come Formato Video MP4 con compatibilità universale, Estrazione Audio MP3 e Salva suoni e musica TikTok con <a href="/savefrom-download-from-tiktok/" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
 'sf.feature3': 'Elaborazione video istantanea di SaveFrom senza tempi di attesa o code per download video Tiktok rapidi',
-'sf.feature4': 'Savefrom è al 100% gratuito da usare: Nessuna creazione account necessaria e Nessuna installazione software richiesta per <a href="/download-tiktok-video" class="font-semibold text-lime-500 hover:text-lime-800 underline">Scaricare video Tiktok</a>.',
+'sf.feature4': 'Savefrom è al 100% gratuito da usare: Nessuna creazione account necessaria e Nessuna installazione software richiesta per <a href="/download-tiktok-video/" class="font-semibold text-lime-500 hover:text-lime-800 underline">Scaricare video Tiktok</a>.',
 'sf.feature5': 'Con la migliore Compatibilità Multipiattaforma, SaveFrom è uno strumento basato su browser che funziona su Windows, Mac, Android, iOS - usa Chrome, Firefox, Safari con interfaccia mobile-friendly',
 'sf.feature6': 'Lo Scaricatore Tiktok supporta Download Illimitati, Nessun limite giornaliero di download. Scarica quanti video TikTok desideri con supporto imminente per download batch',
 'sf.feature7': 'SaveFrom ha un\'Interfaccia User-Friendly. Funzionalità semplice copia-incolla, pulsante download con un clic e design pulito con poche pubblicità',
@@ -1300,7 +1331,7 @@ it: {
 'sf.download': 'Seleziona e Clicca Scarica',
 'sf.save': 'Salva il Video - Il file viene scaricato direttamente sul tuo dispositivo',
 'sfhow.step1': 'Apri l\'app TikTok, TikTok Lite o il sito tiktok.com nel browser. Trova il video TikTok. Per copiare l\'URL Video, clicca sull\'icona <strong class="text-green-600 hover:text-green-800">"Condividi"</strong> in basso a destra e clicca <strong class="text-green-600 hover:text-green-800">"Copia Link"</strong>.',
-'sfhow.step2': 'Visita "<a href="/savefrom-download-from-tiktok" class="font-semibold text-green-600 hover:text-lime-600 underline">SaveFrom Scaricatore video TikTok</a>". Incolla il link copiato in SaveFrom e clicca <strong class="text-green-600 hover:text-green-800">"Scarica"</strong>.',
+'sfhow.step2': 'Visita "<a href="/savefrom-download-from-tiktok/" class="font-semibold text-green-600 hover:text-lime-600 underline">SaveFrom Scaricatore video TikTok</a>". Incolla il link copiato in SaveFrom e clicca <strong class="text-green-600 hover:text-green-800">"Scarica"</strong>.',
 'sfhow.step3': 'Seleziona il Server per scaricare o Salvare video TikTok. Puoi scegliere di scaricare il Video TikTok con o senza watermark per salvare il file. Clicca il pulsante <strong class="text-green-600 hover:text-green-800">"Scarica"</strong>.',
 'sfhow.step4': 'Salva il video TikTok senza watermark o l\'immagine sul tuo dispositivo e Goditi',
 
@@ -1309,9 +1340,9 @@ it: {
 'sf.q1': 'Posso scaricare video TikTok con l\'audio originale intatto usando SaveFrom?',
 'sf.ans1': 'Sì! SaveFrom scarica video TikTok con il loro audio originale incluso, preservando la completa esperienza di visione e ascolto senza modifiche.',
 'sf.q2': 'SaveFrom supporta solo il formato MP4 per scaricare video TikTok o sono disponibili altri formati?',
-'sf.ans2': 'SaveFrom supporta più formati inclusi MP4, WEBM e 3GP, a seconda del browser e del dispositivo che stai usando. TikTok in MP4 è il formato più comunemente offerto e ampiamente compatibile.',
+'sf.ans2': 'SaveFrom supporta più formati inclusi MP4 / MP3, a seconda del browser e del dispositivo che stai usando. TikTok in MP4 è il formato più comunemente offerto e ampiamente compatibile.',
 'sf.q3': 'È possibile scaricare video TikTok direttamente dal browser mobile senza installare un\'app?',
-'sf.ans3': 'Assolutamente sì. Gli utenti possono scaricare video TikTok direttamente sia su Android che iPhone tramite i loro browser mobili (come Chrome o Safari) incollando l\'URL del video in SaveFrom.net—nessuna installazione app richiesta.',
+'sf.ans3': 'Assolutamente sì. Gli utenti possono scaricare video TikTok direttamente sia su Android che iPhone tramite i loro browser mobili (come Chrome o Safari) incollando l\'URL del video in TikTokio—nessuna installazione app richiesta.',
 'sf.q4': 'Usare SaveFrom per scaricare video TikTok viola i termini di servizio di TikTok?',
 'sf.ans4': 'SaveFrom fornisce uno strumento scaricatore TikTok basato su web per uso personale offline; gli utenti dovrebbero comunque consultare i termini di servizio di TikTok e rispettare il copyright. SaveFrom non ospita né ridistribuisce contenuti—facilita solo download diretti dai server di TikTok.',
 'sf.q5': 'Devo creare un account o effettuare il login per scaricare video TikTok con SaveFrom?',
@@ -1592,7 +1623,7 @@ ar: {
 	'tvd.how1': 'انسخ رابط فيديو تيك توك',
 	'tvd.how1text': 'افتح تطبيق تيك توك أو الموقع وانسخ رابط الفيديو الذي تريد تحميله.',
 	'tvd.how2': 'الصق رابط الفيديو',
-	'tvd.how2text': 'الصق الرابط في حقل الإدخال في موقعنا <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'الصق الرابط في حقل الإدخال في موقعنا <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'تحميل فيديو تيك توك',
 	'tvd.how3text': 'بعد المعالجة، اضغط على "Download" للحصول على الفيديو وحفظه على جهازك في ثوانٍ.',
 	
@@ -1611,7 +1642,7 @@ ar: {
 	
 	
 	'dtv.how3': 'الصق رابط الفيديو',
-	'dtv.how3paste': 'الصق الرابط في مربع الإدخال في TikTokio <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'dtv.how3paste': 'الصق الرابط في مربع الإدخال في TikTokio <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'dtv.how4': 'تحميل فيديو تيك توك',
 	'dtv.how4text': 'بعد المعالجة، سيقوم الموقع بجلب الفيديو. اضغط على <strong>"Download"</strong> لحفظ الفيديو في ثوانٍ.',
 	
@@ -1631,7 +1662,7 @@ ar: {
 	'how.step1': 'انسخ رابط فيديو تيك توك',
     'how.step1text': 'افتح تيك توك وانسخ رابط الفيديو عن طريق الضغط على <strong>"مشاركة"</strong> ثم <strong>"نسخ الرابط"</strong>.',
 	'how.step2': 'اللصق والمعالجة',
-    'how.step2text': 'افتح موقع TikTokio <a href="/" class="hover:text-white underline">[https://tiktokio.cam]</a> والصق الرابط في المربع واضغط <strong>"Download"</strong>.',
+    'how.step2text': 'افتح موقع TikTokio <a href="/" class="hover:text-white underline">tiktokio.cam</a> والصق الرابط في المربع واضغط <strong>"Download"</strong>.',
 	'how.step3': 'حفظ فيديو تيك توك',
 	'how.step3text': 'اختر خيار التحميل بدون علامة مائية واضغط <strong>"Download"</strong>.',
 
@@ -1701,7 +1732,7 @@ ar: {
     'st.text1': 'يعتبر SaveTik وجهة عالمية للمستخدمين الباحثين عن الجودة والسرعة دون تعقيدات التسجيل أو البرامج الإضافية.',
 	'st.text2': 'مع ميزة SaveTik في TikTokio، ستحصل على الجودة الأصلية للفيديو مع ضمان الإزالة الكاملة للشعارات.',
 	'st.text3': 'يوفر تجربة مبسطة: فيديو بدون علامة مائية، وتحميلات سريعة جداً.',
-	'st.text4': 'سواء كنت تستخدم آيفون أو أندرويد، يمكنك استخدام <a href="/savefrom-download-from-tiktok" >SaveFrom</a> لحفظ المحتوى مباشرة.',
+	'st.text4': 'سواء كنت تستخدم آيفون أو أندرويد، يمكنك استخدام <a href="/savefrom-download-from-tiktok/" >SaveFrom</a> لحفظ المحتوى مباشرة.',
     'st.featureh': 'ميزات Save Tiktok:', 
 	'st.fth1': 'تحميل غير محدود', 
 	'st.feature1': 'حمل فيديوهات تيك توك بدون حدود مجاناً.',
@@ -1759,7 +1790,7 @@ ar: {
 	'sf.text3': 'خدمة مجانية 100% توفر جودة عالية دون الحاجة لدفع أي رسوم.',
 	'sf.featureh': 'الميزات الرئيسية لـ SaveFrom', 
 	'sf.feature1': 'تحميل فيديوهات بدون علامة مائية للحصول على ملفات نظيفة.',
-  	'sf.feature2': 'خيارات متعددة مثل MP4 واستخراج الصوت MP3 عبر <a href="/savefrom-download-from-tiktok" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
+  	'sf.feature2': 'خيارات متعددة مثل MP4 واستخراج الصوت MP3 عبر <a href="/savefrom-download-from-tiktok/" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
     'sf.feature3': 'معالجة فورية دون انتظار.',
 	'sf.feature4': 'لا حاجة لحساب أو تثبيت برامج.',
 	'sf.feature5': 'توافق كامل مع جميع المتصفحات والأنظمة.',
@@ -1778,7 +1809,7 @@ ar: {
 	'sf.save': 'حفظ الفيديو على الجهاز مباشرة', 
 
 	'sfhow.step1': 'افتح تيك توك، اضغط <strong>"مشاركة"</strong> ثم <strong>"نسخ الرابط."</strong>',
-	'sfhow.step2': 'قم بزيارة <a href="/savefrom-download-from-tiktok">SaveFrom</a>، الصق الرابط واضغط <strong>"Download."</strong>',
+	'sfhow.step2': 'قم بزيارة <a href="/savefrom-download-from-tiktok/">SaveFrom</a>، الصق الرابط واضغط <strong>"Download."</strong>',
 	'sfhow.step3': 'اختر السيرفر ونوع الملف، ثم اضغط <strong>"Download."</strong>',
 	'sfhow.step4': 'احفظ الفيديو واستمتع به.',
 	
@@ -1787,7 +1818,7 @@ ar: {
 	'sf.q1': 'هل يمكنني التحميل مع الصوت الأصلي؟',
 	'sf.ans1': 'نعم! يتم الحفظ مع الصوت الأصلي دون تعديل.',
 	'sf.q2': 'ما هي الصيغ المتوفرة؟',
-	'sf.ans2': 'يدعم MP4 و WEBM و 3GP حسب جهازك.',
+	'sf.ans2': 'يدعم MP4 للفيديو وMP3 للصوت.',
 	'sf.q3': 'هل يمكنني التحميل من متصفح الموبايل؟',
 	'sf.ans3': 'بالتأكيد، عبر كروم أو سفاري دون الحاجة لتطبيقات.',
 	'sf.q4': 'هل ينتهك شروط تيك توك؟',
@@ -2078,7 +2109,7 @@ ar: {
 	'tvd.how1': 'Copier le Lien de la Vidéo TikTok',
 	'tvd.how1text': 'Ouvrez l’application TikTok, TikTok Lite ou le site web et copiez le lien de la vidéo.',
 	'tvd.how2': 'Coller l’URL de la Vidéo TikTok',
-	'tvd.how2text': 'Collez le lien dans le champ d’entrée de notre téléchargeur <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'Collez le lien dans le champ d’entrée de notre téléchargeur <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'Télécharger la Vidéo TikTok',
 	'tvd.how3text': 'Cliquez sur "Télécharger" pour obtenir votre vidéo et l’enregistrer sur votre appareil en quelques secondes.',
 	
@@ -2097,7 +2128,7 @@ ar: {
 	
 	
 	'dtv.how3': 'Coller l’URL de la Vidéo',
-	'dtv.how3paste': 'Collez le lien dans la zone d’entrée de TikTokio <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'dtv.how3paste': 'Collez le lien dans la zone d’entrée de TikTokio <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'dtv.how4': 'Télécharger la Vidéo TikTok',
 	'dtv.how4text': 'Cliquez sur <strong>"Télécharger"</strong> pour enregistrer la vidéo sur votre appareil instantanément.',
 	
@@ -2117,7 +2148,7 @@ ar: {
 	'how.step1': 'Copier le Lien TikTok',
     'how.step1text': 'Appuyez sur <strong>"Partager"</strong> puis <strong>"Copier le lien"</strong> sur la vidéo TikTok.',
 	'how.step2': 'Coller et Traiter',
-    'how.step2text': 'Allez sur <a href="/" class="hover:text-white underline">[https://tiktokio.cam]</a>, collez le lien et cliquez sur <strong>"Télécharger"</strong>.',
+    'how.step2text': 'Allez sur <a href="/" class="hover:text-white underline">tiktokio.cam</a>, collez le lien et cliquez sur <strong>"Télécharger"</strong>.',
 	'how.step3': 'Enregistrer la Vidéo',
 	'how.step3text': 'Sélectionnez l’option sans filigrane et enregistrez.',
 
@@ -2245,7 +2276,7 @@ ar: {
 	'sf.text3': 'C’est une solution gratuite qui permet de télécharger en plusieurs qualités.',
 	'sf.featureh': 'Caractéristiques Clés de SaveFrom', 
 	'sf.feature1': 'Téléchargement sans filigrane pour des fichiers de haute qualité.',
-  	'sf.feature2': 'Options MP4 et extraction MP3 avec <a href="/savefrom-download-from-tiktok">SaveFrom</a>.',
+  	'sf.feature2': 'Options MP4 et extraction MP3 avec <a href="/savefrom-download-from-tiktok/">SaveFrom</a>.',
     'sf.feature3': 'Traitement vidéo instantané sans file d’attente.',
 	'sf.feature4': '100% gratuit, pas d’installation de logiciel.',
 	'sf.feature5': 'Compatibilité multi-plateforme (Windows, Mac, Android, iOS).',
@@ -2264,7 +2295,7 @@ ar: {
 	'sf.save': 'Le fichier s’enregistre directement', 
 
 	'sfhow.step1': 'Sur TikTok, cliquez sur l’icône <strong>"Partager"</strong> puis <strong>"Copier le lien"</strong>.',
-	'sfhow.step2': 'Allez sur <a href="/savefrom-download-from-tiktok">SaveFrom</a>, collez et cliquez.',
+	'sfhow.step2': 'Allez sur <a href="/savefrom-download-from-tiktok/">SaveFrom</a>, collez et cliquez.',
 	'sfhow.step3': 'Sélectionnez le serveur et cliquez sur <strong>"Télécharger"</strong>.',
 	'sfhow.step4': 'Enregistrez et profitez.',
 	
@@ -2560,7 +2591,7 @@ ar: {
 	'tvd.how1': 'TikTok Link kopieren',
 	'tvd.how1text': 'Öffnen Sie TikTok und kopieren Sie den Link des gewünschten Videos.',
 	'tvd.how2': 'URL einfügen',
-	'tvd.how2text': 'Fügen Sie den Link in das Feld auf <a href="/download-tiktok-video/">https://tiktokio.cam]</a> ein.',
+	'tvd.how2text': 'Fügen Sie den Link in das Feld auf <a href="/download-tiktok-video/">tiktokio.cam</a> ein.',
 	'tvd.how3': 'Video herunterladen',
 	'tvd.how3text': 'Klicken Sie auf "Download", um das Video in Sekunden auf Ihrem Gerät zu speichern.',
 	
@@ -2727,7 +2758,7 @@ ar: {
 	'sf.text3': 'Kostenlose Lösung für HD-Inhalte ohne Registrierung.',
 	'sf.featureh': 'SaveFrom Hauptfunktionen', 
 	'sf.feature1': 'Downloads ohne Wasserzeichen für saubere Dateien.',
-  	'sf.feature2': 'MP4 und MP3 Optionen mit <a href="/savefrom-download-from-tiktok">SaveFrom</a>.',
+  	'sf.feature2': 'MP4 und MP3 Optionen mit <a href="/savefrom-download-from-tiktok/">SaveFrom</a>.',
     'sf.feature3': 'Sofortige Verarbeitung ohne Warteschlangen.',
 	'sf.feature4': '100% kostenlos, keine Software-Installation.',
 	'sf.feature5': 'Funktioniert auf Windows, Mac, Android, iOS.',
@@ -2746,7 +2777,7 @@ ar: {
 	'sf.save': 'Datei wird direkt gespeichert', 
 
 	'sfhow.step1': 'Bei TikTok auf <strong>"Teilen"</strong> -> <strong>"Link kopieren"</strong>.',
-	'sfhow.step2': 'Auf <a href="/savefrom-download-from-tiktok">SaveFrom</a> einfügen.',
+	'sfhow.step2': 'Auf <a href="/savefrom-download-from-tiktok/">SaveFrom</a> einfügen.',
 	'sfhow.step3': 'Server wählen und <strong>"Download"</strong> klicken.',
 	'sfhow.step4': 'Video speichern und genießen.',
 	
@@ -2755,7 +2786,7 @@ ar: {
 	'sf.q1': 'Audio inklusive?',
 	'sf.ans1': 'Ja, SaveFrom speichert Videos mit Original-Ton.',
 	'sf.q2': 'Welche Formate?',
-	'sf.ans2': 'Hauptsächlich MP4, aber auch WEBM/3GP möglich.',
+	'sf.ans2': 'MP4 für Videos und MP3 für Audio.',
 	'sf.q3': 'Mobiler Browser?',
 	'sf.ans3': 'Ja, Chrome oder Safari auf dem Handy funktionieren perfekt.',
 	'sf.q4': 'Nutzungsbedingungen?',
@@ -3041,7 +3072,7 @@ es: {
 	'tvd.how1': 'Copia el enlace del video de TikTok',
 	'tvd.how1text': 'Abre TikTok, busca el video y copia su enlace de compartir.',
 	'tvd.how2': 'Pega la URL del video',
-	'tvd.how2text': 'Pega el enlace en nuestro campo de entrada en <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'Pega el enlace en nuestro campo de entrada en <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'Descarga el video',
 	'tvd.how3text': 'Haz clic en "Download" para guardar el video en tu dispositivo en segundos.',
 	
@@ -3204,7 +3235,7 @@ es: {
 	'sf.text3': 'Es una solución 100% gratuita y de alta calidad.',
 	'sf.featureh': 'Características de SaveFrom:', 
 	'sf.feature1': 'Videos sin marca de agua para un acabado profesional.',
-  	'sf.feature2': 'Opciones de MP4 y MP3 con <a href="/savefrom-download-from-tiktok">SaveFrom</a>.',
+  	'sf.feature2': 'Opciones de MP4 y MP3 con <a href="/savefrom-download-from-tiktok/">SaveFrom</a>.',
     'sf.feature3': 'Sin esperas ni colas.',
 	'sf.feature4': 'No requiere instalar software.',
 	'sf.feature5': 'Compatible con Windows, Mac, Android e iOS.',
@@ -3223,7 +3254,7 @@ es: {
 	'sf.save': 'El archivo se baja directamente', 
 
 	'sfhow.step1': 'En TikTok, pulsa <strong>"Compartir"</strong> y <strong>"Copiar enlace"</strong>.',
-	'sfhow.step2': 'Visita <a href="/savefrom-download-from-tiktok">SaveFrom</a> y pega el link.',
+	'sfhow.step2': 'Visita <a href="/savefrom-download-from-tiktok/">SaveFrom</a> y pega el link.',
 	'sfhow.step3': 'Elige el servidor y pulsa <strong>"Download"</strong>.',
 	'sfhow.step4': 'Guarda y disfruta.',
 	
@@ -3232,7 +3263,7 @@ es: {
 	'sf.q1': '¿Baja con el audio original?',
 	'sf.ans1': 'Sí, se mantiene el audio completo.',
 	'sf.q2': '¿Formatos?',
-	'sf.ans2': 'Principalmente MP4, pero también WEBM o 3GP.',
+	'sf.ans2': 'MP4 para vídeo y MP3 para audio.',
 	'sf.q3': '¿Desde el móvil?',
 	'sf.ans3': 'Sí, directamente desde Chrome o Safari.',
 	'sf.q4': '¿Viola los términos de TikTok?',
@@ -3953,7 +3984,7 @@ id: {
 	'tvd.how1': 'Salin Tautan Video TikTok',
 	'tvd.how1text': 'Buka aplikasi TikTok, TikTok Lite, atau Situs Web dan salin tautan video yang ingin Anda unduh.',
 	'tvd.how2': 'Tempel URL Video TikTok',
-	'tvd.how2text': 'Tempel tautan video TikTok yang disalin ke kolom input pengunduh TikTok kami <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'Tempel tautan video TikTok yang disalin ke kolom input pengunduh TikTok kami <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'Unduh Video TikTok',
 	'tvd.how3text': 'Setelah proses pengambilan video selesai. Klik "Download" untuk mendapatkan unduhan Tiktok favorit Anda dan simpan video ke perangkat Anda dalam hitungan detik.',
 	
@@ -3992,7 +4023,7 @@ id: {
 	'how.step1': 'Salin Tautan Video TikTok',
     'how.step1text': 'Buka aplikasi atau situs web TikTok, cari dan salin tautan Video TikTok dengan mengetuk <strong>"Bagikan"</strong> dan <strong>"Salin Tautan"</strong>.',
 	'how.step2': 'Tempel dan Proses',
-    'how.step2text': 'Buka TikTokio <a href="/" class="hover:text-white underline">[https://tiktokio.cam]</a> dan tempel tautan video yang disalin ke dalam kotak lalu tekan <strong>"Download"</strong>.',
+    'how.step2text': 'Buka TikTokio <a href="/" class="hover:text-white underline">tiktokio.cam</a> dan tempel tautan video yang disalin ke dalam kotak lalu tekan <strong>"Download"</strong>.',
 	'how.step3': 'Simpan Video TikTok',
 	'how.step3text': 'Pilih opsi untuk unduhan tiktok tanpa watermark & klik <strong>"Download"</strong>.',
 
@@ -4107,7 +4138,7 @@ id: {
 	'sf.text2': 'SaveFrom memungkinkan Anda memilih format video pilihan sesuai kompatibilitas perangkat Anda.',
 	'sf.featureh': 'Fitur Utama SaveFrom - TikTok Video Downloader', 
 	'sf.feature1': 'Unduh video tanpa watermark TikTok untuk file berkualitas tinggi.',
-  	'sf.feature2': 'Dapatkan opsi format MP4 atau ekstraksi audio MP3 dengan <a href="/savefrom-download-from-tiktok" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
+  	'sf.feature2': 'Dapatkan opsi format MP4 atau ekstraksi audio MP3 dengan <a href="/savefrom-download-from-tiktok/" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
     'sf.feature3': 'Pemrosesan video instan tanpa waktu tunggu.',
 	'sf.feature4': '100% gratis digunakan tanpa perlu akun atau instalasi.',
 	'sf.feature5': 'Kompatibilitas lintas platform yang sangat baik (Windows, Mac, Android, iOS).',
@@ -4123,7 +4154,7 @@ id: {
 	'sf.save': 'Simpan Video - File akan terunduh langsung', 
 
 	'sfhow.step1': 'Buka TikTok, cari video, dan klik <strong>"Bagikan"</strong> lalu <strong>"Salin Tautan."</strong>',
-	'sfhow.step2': 'Kunjungi <a href="/savefrom-download-from-tiktok">SaveFrom</a> dan tempel tautannya.',
+	'sfhow.step2': 'Kunjungi <a href="/savefrom-download-from-tiktok/">SaveFrom</a> dan tempel tautannya.',
 	'sfhow.step3': 'Pilih server dan klik tombol <strong>"Download"</strong>.',
 	'sfhow.step4': 'Simpan video tanpa watermark ke perangkat Anda.',
 	
@@ -4388,7 +4419,7 @@ ru: {
 	'tvd.how1': 'Скопируйте ссылку на видео',
 	'tvd.how1text': 'Откройте приложение или сайт TikTok и скопируйте ссылку на видео, которое хотите скачать.',
 	'tvd.how2': 'Вставьте ссылку (URL)',
-	'tvd.how2text': 'Вставьте скопированную ссылку в поле ввода на нашем сайте <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'Вставьте скопированную ссылку в поле ввода на нашем сайте <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'Скачайте видео',
 	'tvd.how3text': 'Нажмите кнопку «Скачать», чтобы сохранить видео на устройство за считанные секунды.',
 	
@@ -4539,7 +4570,7 @@ ru: {
 	'sf.save': 'Сохранить на устройство', 
 
 	'sfhow.step1': 'В TikTok нажмите значок «Поделиться» и выберите «Копировать ссылку».',
-	'sfhow.step2': 'Перейдите на <a href="/savefrom-download-from-tiktok">SaveFrom</a> и вставьте ссылку.',
+	'sfhow.step2': 'Перейдите на <a href="/savefrom-download-from-tiktok/">SaveFrom</a> и вставьте ссылку.',
 	'sfhow.step3': 'Выберите сервер и нажмите кнопку «Скачать».',
 	
 	// FAQs SaveFrom
@@ -4800,7 +4831,7 @@ ru: {
 	'tvd.how1': 'Copie o Link do Vídeo do TikTok',
 	'tvd.how1text': 'Abra o app do TikTok ou o site e copie o link do vídeo que deseja baixar.',
 	'tvd.how2': 'Cole a URL do Vídeo',
-	'tvd.how2text': 'Cole o link no campo de entrada em <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'Cole o link no campo de entrada em <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'Baixe o Vídeo',
 	'tvd.how3text': 'Após o processamento, clique em "Download" para salvar o vídeo no seu dispositivo em segundos.',
 	
@@ -4951,7 +4982,7 @@ ru: {
 	'sf.save': 'O arquivo será salvo diretamente', 
 
 	'sfhow.step1': 'No TikTok, clique em <strong>"Compartilhar"</strong> e <strong>"Copiar Link"</strong>.',
-	'sfhow.step2': 'Acesse o <a href="/savefrom-download-from-tiktok">SaveFrom</a> e cole o link.',
+	'sfhow.step2': 'Acesse o <a href="/savefrom-download-from-tiktok/">SaveFrom</a> e cole o link.',
 	'sfhow.step3': 'Selecione o servidor e clique em <strong>"Download"</strong>.',
 	
 	// FAQs SaveFrom
@@ -5250,7 +5281,7 @@ ko: {
 	'how.step1': '틱톡 비디오 링크 복사',
     'how.step1text': '틱톡 앱이나 웹사이트에서 <strong>"공유"</strong>와 <strong>"링크 복사"</strong>를 눌러 링크를 가져옵니다.',
 	'how.step2': '붙여넣기 및 처리',
-    'how.step2text': 'TikTokio <a href="/" class="hover:text-white underline">[https://tiktokio.cam]</a>를 열고 복사한 링크를 박스에 붙여넣은 뒤 <strong>"Download"</strong>를 누릅니다.',
+    'how.step2text': 'TikTokio <a href="/" class="hover:text-white underline">tiktokio.cam</a>를 열고 복사한 링크를 박스에 붙여넣은 뒤 <strong>"Download"</strong>를 누릅니다.',
 	'how.step3': '틱톡 비디오 저장',
 	'how.step3text': '워터마크 없는 다운로드 옵션을 선택하고 <strong>"Download"</strong>를 클릭합니다.',
 
@@ -5318,7 +5349,7 @@ ko: {
 	'st.h2_1': ' - 온라인 틱톡 비디오 다운로더',
 	'st.text': 'SaveTik은 틱톡 다운로드 과정을 원활하고 효율적으로 만들기 위해 설계되었습니다. 워터마크 없이 영상을 저장하는 데 최적화되어 있으며, 앱 설치 없이 모바일(안드로이드, 아이폰), 태블릿, 컴퓨터에서 모두 작동합니다.',
 	'st.text2': '가장 빠르고 안전한 웹 기반 도구인 SaveTik은 원본 품질 그대로 영상을 가져오며, 로고 없이 깔끔하게 저장하여 전문가 수준의 결과물을 제공합니다.',
-	'st.text3': 'Save Tik은 로고와 사용자 이름을 제거한 영상을 즉시 처리하며, 별도의 앱 설치 없이 브라우저에서 직접 <a href="/savefrom-download-from-tiktok" >SaveFrom</a> 콘텐츠를 저장할 수 있게 해줍니다.',
+	'st.text3': 'Save Tik은 로고와 사용자 이름을 제거한 영상을 즉시 처리하며, 별도의 앱 설치 없이 브라우저에서 직접 <a href="/savefrom-download-from-tiktok/" >SaveFrom</a> 콘텐츠를 저장할 수 있게 해줍니다.',
     'st.featureh': 'TikTokio - SaveTik 특징:', 
 	'st.fth1': '무제한 다운로드', 
 	'st.feature1': '횟수 제한 없이 무료로 틱톡 영상을 다운로드하세요.',
@@ -5386,7 +5417,7 @@ ko: {
 	'sf.save': '영상 저장 - 기기로 즉시 다운로드', 
 
 	'sfhow.step1': '틱톡에서 공유 아이콘을 누르고 <strong>"링크 복사"</strong>를 클릭합니다.',
-	'sfhow.step2': '<a href="/savefrom-download-from-tiktok">SaveFrom</a>에 접속하여 링크를 붙여넣습니다.',
+	'sfhow.step2': '<a href="/savefrom-download-from-tiktok/">SaveFrom</a>에 접속하여 링크를 붙여넣습니다.',
 	'sfhow.step3': '원하는 서버와 옵션을 선택하고 <strong>"Download"</strong>를 누릅니다.',
 	'sfhow.step4': '워터마크가 제거된 영상을 기기에 저장하고 감상하세요.',
 	
@@ -5649,7 +5680,7 @@ tl: {
 	'tvd.how1': 'Kopyahin ang TikTok Video Link',
 	'tvd.how1text': 'Buksan ang TikTok app, TikTok Lite o Website at kopyahin ang video link na nais mong i-download.',
 	'tvd.how2': 'I-paste ang TikTok Video URL',
-	'tvd.how2text': 'I-paste ang kinopyang TikTok Video link sa aming TikTok downloader <a href="/download-tiktok-video/">https://tiktokio.cam]</a> input field.',
+	'tvd.how2text': 'I-paste ang kinopyang TikTok Video link sa aming TikTok downloader <a href="/download-tiktok-video/">tiktokio.cam</a> input field.',
 	'tvd.how3': 'I-download ang TikTok Video',
 	'tvd.how3text': 'Pagkatapos ng proseso upang makuha ang mga Video. I-click ang "Download" upang makuha ang iyong paboritong Tiktok download at i-save ang video sa iyong device sa loob ng ilang segundo.',
 	
@@ -5668,7 +5699,7 @@ tl: {
 	
 	
 	'dtv.how3': 'I-paste ang Video URL',
-	'dtv.how3paste': 'I-paste ang link sa TikTokio - TikTok downloader <a href="/download-tiktok-video/">https://tiktokio.cam]</a> input box.',
+	'dtv.how3paste': 'I-paste ang link sa TikTokio - TikTok downloader <a href="/download-tiktok-video/">tiktokio.cam</a> input box.',
 	'dtv.how4': 'I-download ang TikTok Video',
 	'dtv.how4text': 'Pagkatapos ng proseso, kukunin ng TikTokio ang mga TikTok Video. I-click ang <strong>"Download"</strong> upang I-download ang iyong paboritong Tiktok Video at I-save ang TikTok video sa iyong device sa loob ng ilang segundo.',
 	
@@ -5729,7 +5760,7 @@ tl: {
 	'guide.apk.h2': 'May TikTokio APK o Mod APK Ba?',
 	'guide.apk.html': '<p>Walang kailangang i-install para magamit ang TikTokio. Website ito at bubukas sa browser. Kung may nakita kang file na may pangalang &ldquo;TikTokio APK&rdquo; o &ldquo;mod APK&rdquo; sa ibang site, mag-ingat. Ang mga &ldquo;mod&rdquo; ay binago ng hindi kilalang tao, at maaari itong maglaman ng malware, mag-spam ng ads, o magnakaw ng account. Mas ligtas na manatili sa browser at huwag mag-install mula sa hindi kilalang source.</p><p>Isa pang paalala: hindi kailanman hihingin ng TikTokio ang password ng iyong TikTok account. Kung may downloader na humihingi nito, umalis agad sa page.</p>',
 	'guide.spelling.h2': 'Tamang Spelling: TikTokio at tiktokio.cam',
-	'guide.spelling.html': '<p>Madalas masulat nang iba ang pangalan na ito, tulad ng &ldquo;tiktikio,&rdquo; &ldquo;tiktokoi,&rdquo; &ldquo;tikokio&rdquo; o &ldquo;tiktoktio.&rdquo; Ang tamang pagsulat ay <strong>TikTokio</strong>, at <strong>.cam</strong> ang dulo ng address, hindi .com. Kung ang tiktokio.cam ang hinahanap mo, ang page na ito ang opisyal na bersyon sa Tagalog. I-bookmark ito sa browser o idagdag sa Home Screen ng cellphone para hindi mo na kailangang hanapin muli.</p>',
+	'guide.spelling.html': '<p>Ang opisyal na address ng TikTokio ay <strong>tiktokio.cam</strong>. Tiyaking .cam ang dulo bago mag-paste ng link.</p>',
 	'guide.responsible.h2': 'Responsableng Paggamit',
 	'guide.responsible.html': '<p>Karapatan ng gumawa ang bawat video sa TikTok. Gamitin ang TikTokio para sa personal na kopya, pag-aaral, o sa mga nilalamang may pahintulot ka. Huwag i-repost ang gawa ng iba bilang sa iyo, at huwag itong ibenta. Sa Pilipinas, saklaw ng Intellectual Property Code (Republic Act No. 8293) ang proteksyon ng mga akda. Hindi ito legal na payo, kaya kumonsulta sa abogado kung may partikular kang sitwasyon.</p><p>Ang TikTokio ay hindi kaugnay, inendorso, o pag-aari ng TikTok o ng ByteDance. Ang TikTok ay trademark ng may-ari nito. Kung ikaw ang gumawa ng video at gusto mong ipatanggal ang kopya, <a href="/tl/contact/" class="font-semibold text-blue-800 hover:text-orange-600 underline">makipag-ugnayan sa amin</a>. Basahin din ang aming <a href="/tl/privacy-policy/" class="font-semibold text-blue-800 hover:text-orange-600 underline">Patakaran sa Privacy</a> at <a href="/tl/terms-of-service/" class="font-semibold text-blue-800 hover:text-orange-600 underline">Mga Tuntunin ng Serbisyo</a>.</p>',
    
@@ -5744,7 +5775,7 @@ tl: {
   	'md.feature2': 'Kapag gumamit ka ng MusicalDown, nag-da-download ka ng compressed na TikTok Video file. Sinusuportahan ng Musicaldown ang maramihang mga resolution, na nagbibigay-daan sa iyong I-save ang TikTok Videos sa HD, Full HD.',
 	'md.feature3': 'Ang seguridad ay isang priyoridad. Dahil ang MusicalDown ay isang web-based na TikTok Downloader tool, hindi mo kailangang mag-download ng anumang kahina-hinalang APK o browser extension.',
 	'md.feature4': 'Minsan, hindi ang video ang gusto mong i-download, kundi ang trending na tunog. Pinapayagan ka ng MusicalDown na i-convert ang mga video sa TikTok sa mataas na kalidad na mga MP3 file.',
-	'md.feature5': 'Walang limitasyon at Libreng <a href="/download-tiktok-video" class="font-semibold text-pink-600 hover:text-pink-800 underline">TikTok Downloads</a> nang walang mga paghihigpit. Maaari kang mag-download ng kahit gaano karaming video, audio, slideshow o stories sa TikTok nang hindi nag-si-sign up o nagbabayad.',
+	'md.feature5': 'Walang limitasyon at Libreng <a href="/download-tiktok-video/" class="font-semibold text-pink-600 hover:text-pink-800 underline">TikTok Downloads</a> nang walang mga paghihigpit. Maaari kang mag-download ng kahit gaano karaming video, audio, slideshow o stories sa TikTok nang hindi nag-si-sign up o nagbabayad.',
 	'md.feature6': 'Mabilis, Simple at User-Friendly na Interface na ginagawang direkta ang proseso: Kopyahin lamang ang isang TikTok Video URL, i-paste ito sa site at i-download sa loob ng ilang segundo.',
 	  
 	// How it Works Musically Down
@@ -5781,7 +5812,7 @@ tl: {
     'st.text1': 'Ang SaveTik ay isang maaasahang paraan upang mag-download ng mga video sa TikTok. Ang proseso upang I-save ang TikTok video ay ginagawa itong maayos at epektibo. Ang SaveTik ay isang high-performance na TikTok video downloader na nag-aalok ng mahusay na browser-based na karanasan. Ang TikTok Video Download ay hindi nangangailangan ng software installation o account registration. Halina\'t alamin kung bakit ang TikTokio - SaveTik ang naging paboritong destinasyon para sa mga user sa buong mundo.',
 	'st.text2': 'Ang TikTokio kasama ang tampok nitong SaveTik ay nagbibigay ng pinakamabilis at pinakaligtas na TikTok video downloader web-based tool. Ang paggamit ng opsyon na TikTok Save ay nagbibigay-daan sa iyo upang makuha ang orihinal na kalidad ng anumang video sa TikTok. Ang SaveTik ay partikular na na-optimize para sa pag-save ng tik tok nang walang logo, tinitiyak na ang iyong mga download ay mukhang propesyonal at malinis.',
 	'st.text3': 'Pagdating sa mga solusyon sa Pag-save sa tiktok, ang SaveTik TikTok Video Downloader Online ay nag-aalok ng pinadaling karanasan sa user tulad ng: Walang Watermark na Video, Hindi tulad ng opisyal na TikTok app, ang aming Save Tik tool ay nag-aalis ng logo at username mula sa TikTok Download file.',
-	'st.text4': 'Sa pamamagitan ng kidlat-bilis na conversion: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - Ang SaveTik TikTok Video Download tool ay nag-po-proseso ng mga link nang mabilis, na ginagawa kaming isang top-tier na Tiktok Video Downloader para sa mga power user na may cross-platform support. Naka-iPhone ka man, Android o PC, maaari kang mag-<a href="/savefrom-download-from-tiktok" >SaveFrom</a> ng nilalaman ng video sa TikTok nang direkta sa iyong browser nang hindi nag-i-install ng third-party apps.',
+	'st.text4': 'Sa pamamagitan ng kidlat-bilis na conversion: <a href="/" class="font-semibold text-green-600 hover:text-green-800 underline">TikTokio</a> - Ang SaveTik TikTok Video Download tool ay nag-po-proseso ng mga link nang mabilis, na ginagawa kaming isang top-tier na Tiktok Video Downloader para sa mga power user na may cross-platform support. Naka-iPhone ka man, Android o PC, maaari kang mag-<a href="/savefrom-download-from-tiktok/" >SaveFrom</a> ng nilalaman ng video sa TikTok nang direkta sa iyong browser nang hindi nag-i-install ng third-party apps.',
     'st.featureh': 'Mga Tampok ng TikTokio - Save Tiktok video Downloader:', 
 	'st.fth1': 'Walang Limitasyong Download', 
 	'st.feature1': 'I-download ang Tik Tok video nang walang anumang Limitasyon! gamit ang Musicaldown Tiktok Video downloader Nang Walang Watermark nang Libre.',
@@ -5839,9 +5870,9 @@ tl: {
 	'sf.text3': 'Ang SaveFrom ay nag-aalok ng ilang mga benepisyo upang i-download ang video sa Tiktok sa pamamagitan ng paggawa nitong pangunahing pagpipilian para sa sinumang nais mag-save ng mga video sa TikTok na 100% Libre. Gamit ang <a href="/">TikTokio</a> at SaveFrom, hindi na kailangang magbayad ng anuman para gamitin ang SaveFrom. Sa pamamagitan ng High-Quality Tiktok Downloads, pinapayagan ka ng web tool na ito na mag-download ng mga video sa TikTok sa iba\'t ibang kalidad.',
 	'sf.featureh': 'Pangunahing Tampok ng SaveFrom - TikTok Video Downloader', 
 	'sf.feature1': 'I-download ang mga video sa TikTok nang wala ang TikTok watermark. Kumuha ng malinis, mataas na kalidad na mga Tiktok video file, perpekto para sa mga content creator at video editor',
-  	'sf.feature2': 'Para makuha ang maramihang TikTok video download format options tulad ng MP4 Video Format na may Universal compatibility, MP3 Audio Extraction at I-save ang mga tunog at musika sa TikTok gamit ang <a href="/savefrom-download-from-tiktok" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
+  	'sf.feature2': 'Para makuha ang maramihang TikTok video download format options tulad ng MP4 Video Format na may Universal compatibility, MP3 Audio Extraction at I-save ang mga tunog at musika sa TikTok gamit ang <a href="/savefrom-download-from-tiktok/" class="font-semibold text-lime-500 hover:text-lime-800 underline">SaveFrom</a>.',
     'sf.feature3': 'SaveFrom Instant video processing na walang waiting time o queues para sa mabilis na Tiktok video downloads',
-	'sf.feature4': 'Ang Savefrom ay 100% libreng gamitin dahil walang account creation na kailangan at walang software installation na kinakailangan upang <a href="/download-tiktok-video" class="font-semibold text-lime-500 hover:text-lime-800 underline">I-download ang video sa Tiktok</a>.',
+	'sf.feature4': 'Ang Savefrom ay 100% libreng gamitin dahil walang account creation na kailangan at walang software installation na kinakailangan upang <a href="/download-tiktok-video/" class="font-semibold text-lime-500 hover:text-lime-800 underline">I-download ang video sa Tiktok</a>.',
 	'sf.feature5': 'May pinakamahusay na Cross-Platform Compatibility, ang SaveFrom ay isang Browser-based tool na gumagana sa Windows, Mac, Android, iOS - gamitin ang Chrome, Firefox, Safari na may Mobile-friendly interface',
 	'sf.feature6': 'Sinusuportahan ng Tiktok Downloader ang Unlimited Downloads, Walang pang-araw-araw na limitasyon sa pag-download. Mag-download ng kahit gaano karaming TikTok video hangga\'t gusto mo at paparating na suporta sa Batch downloading',
 	'sf.feature7': 'Ang SaveFrom ay may User-Friendly Interface. Simpleng copy-paste functionality, One-click download button na may malinis at simpleng disenyo',
@@ -5858,7 +5889,7 @@ tl: {
 	'sf.save': 'I-save ang Video - Ang file ay direkta sa iyong device', 
 
 	'sfhow.step1': 'Buksan ang TikTok app, TikTok lite o ang tiktok.com site sa browser. Hanapin ang TikTok video. Upang kopyahin ang Video URL, i-click ang <strong class="text-green-600 hover:text-green-800">"Share"</strong> icon sa ibabang kanang sulok at i-click ang <strong class="text-green-600 hover:text-green-800">"Copy Link."</strong>',
-	'sfhow.step2': 'Bisitahin ang "<a href="/savefrom-download-from-tiktok" class="font-semibold text-green-600 hover:text-lime-600 underline">SaveFrom TikTok video downloader</a>". I-paste ang kinopyang link sa SaveFrom at i-click ang <strong class="text-green-600 hover:text-green-800">"Download."</strong>',
+	'sfhow.step2': 'Bisitahin ang "<a href="/savefrom-download-from-tiktok/" class="font-semibold text-green-600 hover:text-lime-600 underline">SaveFrom TikTok video downloader</a>". I-paste ang kinopyang link sa SaveFrom at i-click ang <strong class="text-green-600 hover:text-green-800">"Download."</strong>',
 	'sfhow.step3': 'Pumili ng Server para i-download o I-save ang TikTok video. Maaari kang pumili na mag-download ng TikTok Video na mayroon o walang watermark para i-save ang file. I-click ang <strong class="text-green-600 hover:text-green-800">"Download"</strong> button.',
 	'sfhow.step4': 'I-save ang TikTok watermark-free na video o larawan sa iyong device at Mag-enjoy',
 	
@@ -5867,9 +5898,9 @@ tl: {
 	'sf.q1': 'Maaari ko bang i-download ang mga video sa TikTok nang buo ang orihinal na audio gamit ang SaveFrom?',
 	'sf.ans1': 'Oo! Dina-download ng SaveFrom ang mga video sa TikTok kasama ang kanilang orihinal na audio, pinapanatili ang buong karanasan sa pagtingin at pakikinig nang walang anumang pagbabago.',
 	'sf.q2': 'Sinusuportahan ba ng SaveFrom ang pag-download ng mga video sa TikTok sa MP4 format lamang, o may iba pang mga format na magagamit?',
-	'sf.ans2': 'Sinusuportahan ng SaveFrom ang maramihang mga format kabilang ang MP4, WEBM at 3GP, depende sa browser at device na iyong ginagamit. Ang TikTok to MP4 ang pinaka-karaniwang inaalok at malawak na katugmang format.',
+	'sf.ans2': 'Sinusuportahan ng SaveFrom ang maramihang mga format kabilang ang MP4 / MP3, depende sa browser at device na iyong ginagamit. Ang TikTok to MP4 ang pinaka-karaniwang inaalok at malawak na katugmang format.',
 	'sf.q3': 'Posible bang i-download ang mga video sa TikTok nang direkta mula sa mobile browser nang hindi nag-i-install ng app?',
-	'sf.ans3': 'Tiyak na oo. Ang mga user ay maaaring mag-download ng mga video sa TikTok nang direkta sa parehong Android at iPhone sa pamamagitan ng kanilang mobile browsers (tulad ng Chrome o Safari) sa pamamagitan ng pag-paste ng video URL sa SaveFrom.net—walang app installation na kinakailangan.',
+	'sf.ans3': 'Tiyak na oo. Ang mga user ay maaaring mag-download ng mga video sa TikTok nang direkta sa parehong Android at iPhone sa pamamagitan ng kanilang mobile browsers (tulad ng Chrome o Safari) sa pamamagitan ng pag-paste ng video URL sa TikTokio—walang app installation na kinakailangan.',
 	'sf.q4': 'Ang paggamit ba ng SaveFrom upang mag-download ng mga video sa TikTok ay lalabag sa mga tuntunin ng serbisyo ng TikTok?',
 	'sf.ans4': 'Ang SaveFrom ay nagbibigay ng isang web-based na TikTok downloader tool para sa personal na offline na paggamit, dapat suriin ng mga user ang mga tuntunin ng serbisyo ng TikTok at igalang ang copyright. Ang SaveFrom ay hindi nag-ho-host o nag-re-redistribute ng nilalaman—pinapadali lamang nito ang mga direktang download mula sa mga server ng TikTok.',
 	'sf.q5': 'Kailangan ko bang gumawa ng account o mag-log in para mag-download ng mga video sa TikTok gamit ang SaveFrom?',
@@ -6160,7 +6191,7 @@ tl: {
 	'tvd.how1': 'Kopieer de TikTok Video Link',
 	'tvd.how1text': 'Open de TikTok app of website en kopieer de link van de video die je wilt downloaden.',
 	'tvd.how2': 'Plak de TikTok Video URL',
-	'tvd.how2text': 'Plak de gekopieerde link in het invoerveld op <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'Plak de gekopieerde link in het invoerveld op <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'Download de Video',
 	'tvd.how3text': 'Klik op "Download" om de video binnen enkele seconden op je apparaat op te slaan.',
 	
@@ -6308,7 +6339,7 @@ tl: {
 	'sf.text1': 'SaveFrom is een van de meest efficiënte tools voor het snel opslaan van content.',
 	'sf.featureh': 'Belangrijkste Kenmerken van SaveFrom', 
 	'sf.feature1': 'Download zonder watermerk voor bestanden van hoge kwaliteit.',
-  	'sf.feature2': 'MP4 en MP3 opties met <a href="/savefrom-download-from-tiktok">SaveFrom</a>.',
+  	'sf.feature2': 'MP4 en MP3 opties met <a href="/savefrom-download-from-tiktok/">SaveFrom</a>.',
     'sf.feature3': 'Directe verwerking zonder wachtrijen.',
 	'sf.feature5': 'Werkt op Windows, Mac, Android en iOS.',
 	  
@@ -6321,7 +6352,7 @@ tl: {
 	'sf.save': 'Bestand downloadt direct naar je apparaat', 
 
 	'sfhow.step1': 'Tik op <strong>"Delen"</strong> en dan op <strong>"Link kopiëren"</strong> in TikTok.',
-	'sfhow.step2': 'Ga naar <a href="/savefrom-download-from-tiktok">SaveFrom</a> en plak de link.',
+	'sfhow.step2': 'Ga naar <a href="/savefrom-download-from-tiktok/">SaveFrom</a> en plak de link.',
 	'sfhow.step3': 'Klik op de <strong>"Download"</strong> knop.',
 	'sfhow.step4': 'Sla de video op en geniet.',
 	
@@ -6582,7 +6613,7 @@ ms: {
 	'tvd.how1': 'Salin Pautan Video TikTok',
 	'tvd.how1text': 'Buka aplikasi TikTok atau laman web dan salin pautan video yang ingin anda muat turun.',
 	'tvd.how2': 'Tampal URL Video TikTok',
-	'tvd.how2text': 'Tampal pautan video TikTok yang disalin ke dalam medan input pemuat turun TikTok kami <a href="/download-tiktok-video/">https://tiktokio.cam]</a>.',
+	'tvd.how2text': 'Tampal pautan video TikTok yang disalin ke dalam medan input pemuat turun TikTok kami <a href="/download-tiktok-video/">tiktokio.cam</a>.',
 	'tvd.how3': 'Muat Turun Video TikTok',
 	'tvd.how3text': 'Selepas proses mengambil video selesai. Klik "Download" untuk menyimpan video ke peranti anda dalam beberapa saat.',
 	
@@ -6721,7 +6752,7 @@ ms: {
 	'sf.text1': 'SaveFrom adalah salah satu alat paling cekap untuk muat turun video dengan cepat.',
 	'sf.featureh': 'Ciri Utama SaveFrom', 
 	'sf.feature1': 'Muat turun tanpa tera air untuk kualiti tinggi.',
-  	'sf.feature2': 'Pilihan MP4 dan MP3 dengan <a href="/savefrom-download-from-tiktok">SaveFrom</a>.',
+  	'sf.feature2': 'Pilihan MP4 dan MP3 dengan <a href="/savefrom-download-from-tiktok/">SaveFrom</a>.',
     'sf.feature3': 'Proses serta-merta tanpa menunggu.',
 	'sf.feature5': 'Berfungsi pada Windows, Mac, Android, iOS.',
 	  
@@ -7142,7 +7173,7 @@ ms: {
 	'sf.save': 'Dosya doğrudan cihazınıza iner', 
 
 	'sfhow.step1': 'TikTok\'ta <strong>"Paylaş"</strong> ve <strong>"Bağlantıyı Kopyala"</strong> yapın.',
-	'sfhow.step2': '<a href="/savefrom-download-from-tiktok">SaveFrom</a> sitesine gidip bağlantıyı yapıştırın.',
+	'sfhow.step2': '<a href="/savefrom-download-from-tiktok/">SaveFrom</a> sitesine gidip bağlantıyı yapıştırın.',
 	'sfhow.step3': 'Sunucuyu seçin ve <strong>"Download"</strong> butonuna basın.',
 	
 	// FAQs SaveFrom

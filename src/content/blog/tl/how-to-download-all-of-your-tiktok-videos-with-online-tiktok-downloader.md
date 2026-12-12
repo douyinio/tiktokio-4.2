@@ -18,7 +18,7 @@ Nasa huling yugto na ang TikTok sa Estados Unidos. Kung iniiwasan mo ang TikTok 
 
 Ito ay sa darating na Linggo. Ang app ay naging malaking puwersa sa Estados Unidos sa maraming paraan, mula sa libangan hanggang edukasyon, balita, at kita. Ngunit hindi pa rin malinaw kung ano ang mangyayari sa lahat ng mga video pagkatapos ipatupad ang pagbabawal. 
 
-![Tiktokio-Tiktok Downlaoder](/images/tiktok-downloader-tiktokio.webp "Tiktokio - How to download tiktok video")
+![Tiktokio-Tiktok Downloader](/images/tiktok-downloader-tiktokio.webp "Tiktokio - How to download tiktok video")
 
 
 Bagaman hindi mo mai-save ang buong katalogo ng mga video sa TikTok para mapanood pagkatapos ng pagsasara, maaari mong mai-save ang iyong mga video para hindi ito mawala sa kalawakan ng internet. Magandang ideya ito kung hindi mo pa nai-save ang iyong mga in-upload sa iyong computer o sa isa sa mga mataas na rating na serbisyo sa cloud storage tulad ng Google Drive. May ilang paraan para mai-save ang iyong mga video, depende kung gagamitin mo ang iyong mobile device o computer. Direkta at madali ang proseso at napapanatili ang iyong digital na kayamanan pagkatapos ng pagsasara ng TikTok.

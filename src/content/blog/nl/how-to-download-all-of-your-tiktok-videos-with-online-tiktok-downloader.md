@@ -17,7 +17,7 @@ title: Hoe je TikTok-video's kunt downloaden met een online TikTok-downloader
 Het wordt spannend voor TikTok in de VS. Als je TikTok of het nieuws rond een van de populairste sociale-media-apps hebt gemeden, weet je misschien niet dat de app op het punt staat te worden verboden en op 19 januari te worden stopgezet.  
 Dat is aanstaande zondag. De app is in de Verenigde Staten in veel opzichten een belangrijke speler geworden, van entertainment tot onderwijs en van nieuws tot inkomsten. Maar wat er met alle video's gebeurt nadat het verbod van kracht wordt, is nog onduidelijk.  
 
-![Tiktokio-Tiktok Downlaoder](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Hoe download je een TikTok-video")
+![Tiktokio-Tiktok Downloader](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Hoe download je een TikTok-video")
 
 
 Hoewel je niet de volledige TikTok-videocatalogus kunt opslaan om na de sluiting door te nemen, kun je wel voorkomen dat je video's in de vergetelheid van het internet verdwijnen. Dit is een geweldig idee als je je uploads nog niet hebt opgeslagen op je computer of een van de hoog aangeschreven cloudopslagdiensten zoals Google Drive. Er zijn een paar manieren om je video's op te slaan, afhankelijk van of je je mobiele apparaat of een computer gebruikt. Het proces is eenvoudig en zorgt ervoor dat je je digitale schatten behoudt na de sluiting van TikTok.

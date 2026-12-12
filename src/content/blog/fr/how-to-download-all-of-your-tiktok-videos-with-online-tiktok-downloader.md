@@ -18,7 +18,7 @@ title: Comment télécharger des vidéos TikTok à l'aide d'un outil de téléch
 La situation devient critique pour TikTok aux États-Unis. Si vous avez évité TikTok ou toute actualité concernant l’une des applications de réseaux sociaux les plus populaires, vous ignorez peut-être qu’elle est sur le point d’être interdite et fermée le 19 janvier.  
 C’est-à-dire ce dimanche. L'application est devenue un acteur majeur aux États-Unis à bien des égards, du divertissement à l'éducation, en passant par l'actualité et les revenus. Mais on ne sait toujours pas ce qu'il adviendra de toutes les vidéos une fois l'interdiction entrée en vigueur.  
 
-![Tiktokio-Tiktok Downlaoder](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Comment télécharger une vidéo TikTok")
+![Tiktokio-Tiktok Downloader](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Comment télécharger une vidéo TikTok")
 
 
 Même si vous ne pouvez pas sauvegarder l'intégralité du catalogue de vidéos TikTok pour le consulter après la fermeture, vous pouvez éviter que vos vidéos ne soient perdues dans les limbes d'Internet. C'est une excellente idée si vous n'avez pas encore sauvegardé vos publications sur votre ordinateur ou sur l'un des services de stockage cloud les mieux notés, comme Google Drive. Il existe plusieurs façons de sauvegarder vos vidéos, selon que vous utilisiez votre appareil mobile ou un ordinateur. Le processus est simple et permet de préserver votre trésor numérique après la fermeture de TikTok.

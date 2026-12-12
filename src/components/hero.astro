@@ -1,9 +1,11 @@
 ---
+import { getLangFromUrl } from "../i18n/utils";
 import InputScreen from "./InputScreen";
 import { useTranslations } from "../i18n/utils";
 
 // English homepage hero (uses home.* keys so other pages are not affected)
-const t = useTranslations("en");
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
 ---
 <div class="relative isolate pt-14 bg-amber-600">
   <div class="sm:pt-10">

@@ -17,7 +17,7 @@ title: Cara mengunduh video TikTok menggunakan pengunduh TikTok online
 Situasi TikTok di AS kini semakin mendesak. Jika Anda menghindari TikTok atau berita seputar salah satu aplikasi media sosial paling populer ini, Anda mungkin belum tahu bahwa aplikasi tersebut berada di ambang pelarangan dan penutupan pada 19 Januari.  
 Itu berarti Minggu ini. Aplikasi ini telah menjadi kekuatan besar di Amerika Serikat dalam berbagai hal, mulai dari hiburan hingga pendidikan, berita, dan sumber penghasilan. Namun, apa yang akan terjadi pada semua video setelah larangan tersebut berlaku masih belum jelas.  
 
-![Tiktokio-Tiktok Downlaoder](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Cara mengunduh video TikTok")
+![Tiktokio-Tiktok Downloader](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Cara mengunduh video TikTok")
 
 
 Meskipun Anda tidak bisa menyimpan seluruh katalog video TikTok untuk ditonton setelah penutupan, Anda bisa menyelamatkan video Anda agar tidak hilang di lautan internet. Ini adalah ide bagus jika Anda belum menyimpan unggahan Anda ke komputer atau salah satu layanan penyimpanan cloud terkemuka seperti Google Drive. Ada beberapa cara untuk menyimpan video Anda, tergantung apakah Anda menggunakan perangkat seluler atau komputer. Prosesnya sederhana dan akan menjaga "harta digital" Anda setelah penutupan TikTok.

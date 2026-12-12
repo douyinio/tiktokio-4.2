@@ -17,7 +17,7 @@ title: Çevrimiçi TikTok indirme aracıyla TikTok videoları nasıl indirilir
 TikTok için ABD'de işler son düzlüğe girdi. TikTok'tan ya da bu en popüler sosyal medya uygulamalarından birini çevreleyen haberlerden uzak durduysanız, uygulamanın 19 Ocak'ta yasaklanıp kapatılmanın eşiğinde olduğunu bilmiyor olabilirsiniz.  
 Bu, bu Pazar günü. Uygulama, eğlenceden eğitime, haberlerden gelir elde etmeye kadar birçok açıdan ABD'de önemli bir güç haline geldi. Ancak yasağın yürürlüğe girmesinden sonra tüm videolara ne olacağı hala belirsiz.  
 
-![Tiktokio-Tiktok Downlaoder](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Tiktok videosu nasıl indirilir")
+![Tiktokio-Tiktok Downloader](/images/tiktok-downloader-tiktokio.webp "Tiktokio - Tiktok videosu nasıl indirilir")
 
 
 Kapatma sonrasında incelemek üzere tüm TikTok video kataloğunu kaydedemezsiniz, ancak videolarınızın internetin boşluğunda kalmasını önleyebilirsiniz. Yüklemelerinizi bilgisayarınıza veya Google Drive gibi yüksek puanlı bulut depolama hizmetlerinden birine kaydetmediyseniz, bu harika bir fikirdir. Mobil cihazınızı mı yoksa bilgisayarınızı mı kullandığınıza bağlı olarak videolarınızı kaydetmenin birkaç yolu vardır. İşlem basittir ve TikTok'un kapatılmasından sonra dijital hazinenizi korur.
