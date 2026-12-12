@@ -53,7 +53,7 @@ function AdSlot() {
 
   return (
     // Fixed-height row so the content below does not jump when the ad loads (CLS).
-    <div ref={box} class="w-full my-4 overflow-hidden" style={{ height: `${AD_HEIGHT}px` }}>
+    <div ref={box} class="w-full overflow-hidden" style={{ height: `${AD_HEIGHT}px` }}>
       <iframe
         title="Advertisement"
         srcdoc={AD_DOC}
