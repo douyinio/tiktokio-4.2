@@ -68,7 +68,7 @@ const canonicalUrl = `${siteUrl}${Astro.url.pathname}`;
 const ogImageUrl = `${siteUrl}/${image.replace(/^\/+/, '')}`;
 
 // Pages that only exist in English: no hreflang alternates (they would point to 404s).
-const EN_ONLY_SLUGS = ['tiktok-mp3-downloader', 'tiktokio-apk-app'];
+const EN_ONLY_SLUGS = ['tiktok-mp3-downloader', 'tiktokio-apk-app', 'douyin-video-downloader'];
 const isEnOnly = EN_ONLY_SLUGS.includes(_slug);
 const locales = isEnOnly
   ? ['en']

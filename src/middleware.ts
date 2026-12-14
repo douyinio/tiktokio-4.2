@@ -43,7 +43,9 @@ export const onRequest = defineMiddleware(async (context, next) => {
     pathname.match(/\.(js|css|png|jpg|jpeg|webp|svg|ico|json|xml|txt|avif|woff|woff2|ttf|eot)$/) ||
     pathname === '/robots.txt' ||
     pathname === '/sitemap.xml' ||
-    pathname.includes('/rss.xml')
+    pathname.includes('/rss.xml') ||
+    // English-only pages have no /de/, /fr/... copy, so never language-redirect them
+    /^\/(douyin-video-downloader|tiktok-mp3-downloader|tiktokio-apk-app)\/$/.test(pathname)
   ) {
     return next();
   }

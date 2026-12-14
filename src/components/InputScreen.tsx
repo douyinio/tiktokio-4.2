@@ -1,6 +1,7 @@
 // src/components/InputScreen.tsx
 import { toast, Toaster } from "solid-toast";
 import { createSignal, Show, createEffect, onMount } from "solid-js";
+import { extractDouyinUrl } from "../lib/douyinUrl";
 import InputSection from "./InputSection";
 import ResultSection from "./ResultSection";
 import { engageAdsOnDownload } from "./ResultAd";
@@ -44,6 +45,9 @@ function InputScreen({}: Props) {
 
   // Function to extract TikTok URL from text
   const extractTikTokUrl = (text: string): string => {
+    const douyinUrl = extractDouyinUrl(text);
+    if (douyinUrl) return douyinUrl;
+
     const patterns = [
       /https?:\/\/(?:www\.)?tiktok\.com\/@[^\/\s]*\/video\/\d+[^\s]*/g,
       /https?:\/\/(?:www\.)?tiktok\.com\/t\/[A-Za-z0-9]+[^\s]*/g,

@@ -12,7 +12,7 @@ const ALLOWED_HOST_SUFFIXES = [
   "tiktok.com", "tiktokw.us", "byteoversea.com", "ibytedtos.com", "ibyteimg.com",
   "byteimg.com", "bytecdn.cn", "muscdn.com", "musical.ly", "tikwm.com",
   "douyinpic.com", "douyinvod.com", "douyincdn.com", "snssdk.com", "pstatp.com",
-  "ttwstatic.com", "tiktokcdn.net", "musicallydown.com", "ssstik.io",
+  "ttwstatic.com", "tiktokcdn.net", "musicallydown.com", "ssstik.io", "snapcdn.app",
 ];
 
 const UA_DESKTOP =

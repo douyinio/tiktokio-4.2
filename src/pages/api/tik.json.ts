@@ -4,6 +4,8 @@ import type { APIRoute } from "astro";
 export const prerender = false;
 
 import TikTok from "@tobyg74/tiktok-api-dl";
+import { fetchDouyin, DouyinError } from "../../lib/douyin";
+import { extractDouyinUrl } from "../../lib/douyinUrl";
 
 async function resolveShortUrl(url: string): Promise<string> {
   try {
@@ -327,6 +329,27 @@ export const GET: APIRoute = async ({ request, url: requestUrl }) => {
       });
     }
     
+    // Douyin has its own provider; same response shape as TikTok.
+    const douyinUrl = extractDouyinUrl(url);
+    if (douyinUrl) {
+      try {
+        return new Response(JSON.stringify(await fetchDouyin(douyinUrl)), {
+          status: 200,
+          headers: { ...headers, "Cache-Control": "no-store" }
+        });
+      } catch (douyinError: any) {
+        const known = douyinError instanceof DouyinError;
+        if (!known) console.error("[douyin] unexpected error:", douyinError);
+        return new Response(JSON.stringify({
+          error: known ? douyinError.message : "Unable to fetch the Douyin video.",
+          status: "error"
+        }), {
+          status: known ? douyinError.status : 500,
+          headers: { ...headers, "Cache-Control": "no-store" }
+        });
+      }
+    }
+
     if (!url.includes("tiktok.com") && !url.includes("douyin")) {
       return new Response(JSON.stringify({
         error: "Invalid URL. Please provide a valid TikTok URL.",

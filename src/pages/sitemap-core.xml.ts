@@ -34,6 +34,8 @@ export const GET: APIRoute = async () => {
     { path: '/tiktokio-apk-app/', priority: 0.6, changefreq: 'monthly' },
   ];
 
+  enOnlyPages.push({ path: '/douyin-video-downloader/', priority: 0.8, changefreq: 'weekly' });
+
   const lastmod = new Date().toISOString();
   
   const urls = locales.flatMap(locale => 

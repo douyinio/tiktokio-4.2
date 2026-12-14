@@ -9,6 +9,12 @@
 export function startDownload(url: string, filename: string) {
   if (typeof document === "undefined" || !url) return;
 
+  // Douyin links are marked "#direct": skip the TikTok download worker for them.
+  try {
+    const inner = new URL(url, window.location.href).searchParams.get("url");
+    if (inner?.startsWith("https://") && inner.endsWith("#direct")) url = inner;
+  } catch {}
+
   let sameOrigin = false;
   try {
     sameOrigin = new URL(url, window.location.href).origin === window.location.origin;

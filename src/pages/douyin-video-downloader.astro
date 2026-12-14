@@ -1,0 +1,83 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ContentPage from "../components/content-page.astro";
+import DouyinDownloader from "../components/DouyinDownloader";
+
+const title = "Douyin Video Downloader Without Watermark | Tiktokio";
+const description = "Free Douyin video downloader. Paste a Douyin link or share text and save the video as MP4 or MP3 on phone or PC. No app or login needed.";
+const keywords = "douyin video downloader, download douyin video, douyin downloader without watermark, douyin to mp4, douyin to mp3, chinese tiktok downloader";
+
+const sections = [
+  {
+    h2: "How to download a Douyin video",
+    steps: [
+      "Open the video in the Douyin app or on douyin.com.",
+      "Tap <strong>Share</strong>, then <strong>Copy link</strong> (复制链接).",
+      "Paste it in the box above. You can paste the whole share text; the link is picked out for you.",
+      "Press <strong>Download</strong>, then choose a video or audio button.",
+    ],
+  },
+  {
+    h2: "Douyin without watermark, MP4 and MP3",
+    paragraphs: [
+      "The buttons show the files available for your link, which can include MP4, HD MP4 and MP3. Watermark-free and HD versions depend on what is available for that post, so the choices can differ from video to video.",
+    ],
+  },
+  {
+    h2: "Which Douyin links work",
+    bullets: [
+      "Short share links such as <strong>v.douyin.com/…</strong>",
+      "Video pages such as <strong>douyin.com/video/…</strong>",
+      "Feed or profile links that contain <strong>modal_id</strong>",
+    ],
+    paragraphs: ["Private or deleted videos cannot be downloaded, and photo posts are not supported yet."],
+  },
+  {
+    h2: "Douyin and TikTok: what is the difference?",
+    paragraphs: [
+      "Douyin is the version of the short-video app made for mainland China by ByteDance, which also owns TikTok. The two have separate accounts and content, so Douyin links look different. For TikTok links, use our <a class=\"text-blue-700 underline\" href=\"/tiktok-video-downloader/\">TikTok video downloader</a>.",
+    ],
+  },
+  {
+    h2: "Download on iPhone, Android and computer",
+    bullets: [
+      "<strong>iPhone:</strong> open this page in Safari; saved files appear in the Files app under Downloads.",
+      "<strong>Android:</strong> files are saved to your Downloads folder.",
+      "<strong>Windows and Mac:</strong> use any modern browser; no software is needed.",
+    ],
+  },
+];
+
+const faqs = [
+  { q: "Is this Douyin downloader free?", a: "Yes. It is free to use and you do not need an account. The page is supported by ads." },
+  { q: "Do I need the Douyin app or a Chinese phone number?", a: "You do not need either to use this page. You only need the link to a public video." },
+  { q: "Why does my link not work?", a: "The video may be private or deleted, the link may be incomplete, or the service may be busy. Copy the link again and retry after a few minutes." },
+  { q: "Can I reuse a downloaded video?", a: "The video belongs to its creator. Save it for personal viewing, and get permission before reposting or using it commercially." },
+];
+
+const related = [
+  { href: "/tiktok-video-downloader/", label: "TikTok Video Downloader" },
+  { href: "/tiktok-mp3-downloader/", label: "TikTok to MP3" },
+  { href: "/tiktok-photo-downloader/", label: "TikTok Photo Downloader" },
+];
+
+const appSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: "Tiktokio Douyin Video Downloader",
+  url: "https://tiktokio.cam/douyin-video-downloader/",
+  applicationCategory: "MultimediaApplication",
+  operatingSystem: "Any",
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+};
+---
+
+<Layout title={title} description={description} keywords={keywords} lang="en">
+  <script type="application/ld+json" set:html={JSON.stringify(appSchema)} />
+  <div class="bg-gradient-to-r from-blue-800 to-indigo-900 px-4 pb-12 pt-24 text-center">
+    <h1 class="text-2xl font-bold text-white sm:text-4xl">Douyin Video Downloader</h1>
+    <p class="mt-2 text-lg text-gray-100">Download Douyin videos as MP4 or MP3 from a link or share text.</p>
+    <DouyinDownloader client:load />
+  </div>
+  <ContentPage sections={sections} faqs={faqs} related={related} />
+</Layout>

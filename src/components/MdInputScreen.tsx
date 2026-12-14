@@ -1,5 +1,6 @@
 import { toast, Toaster } from "solid-toast";
 import { createSignal, onCleanup, Show } from "solid-js";
+import { extractDouyinUrl } from "../lib/douyinUrl";
 import InputSection from "./MdInputSection";
 import ResultSection from "./MdResultSection";
 import { engageAdsOnDownload } from "./ResultAd";
@@ -37,6 +38,9 @@ function InputScreen({}: Props) {
 
   // Function to extract TikTok URL from text that might contain promotional content
   const extractTikTokUrl = (text: string): string => {
+    const douyinUrl = extractDouyinUrl(text);
+    if (douyinUrl) return douyinUrl;
+
     // Common TikTok URL patterns - updated to handle query parameters and new formats
     const patterns = [
       // Standard tiktok.com URLs with or without query parameters
