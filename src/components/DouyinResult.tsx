@@ -1,6 +1,5 @@
 import { For, Show } from "solid-js";
 import { startDownload } from "./startDownload";
-import  from "./";
 
 export interface DouyinData {
   desc: string;
