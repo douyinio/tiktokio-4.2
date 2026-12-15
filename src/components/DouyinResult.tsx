@@ -1,5 +1,4 @@
 import { For, Show } from "solid-js";
-import { openDirectLink } from "./directLink";
 import { startDownload } from "./startDownload";
 import  from "./";
 
