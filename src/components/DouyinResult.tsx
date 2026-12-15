@@ -1,5 +1,7 @@
 import { For, Show } from "solid-js";
+import { openDirectLink } from "./directLink";
 import { startDownload } from "./startDownload";
+import AdSlot from "./AdSlot";
 
 export interface DouyinData {
   desc: string;
@@ -36,6 +38,8 @@ export default function DouyinResult(props: {
   onReset: () => void;
 }) {
   const download = (url: string, label: string) => {
+    // Preserve the existing direct-link and download flow.
+    openDirectLink();
     startDownload(
       url,
       `tiktokio.cam_douyin.${/mp3|audio/i.test(label) ? "mp3" : "mp4"}`
@@ -226,6 +230,15 @@ export default function DouyinResult(props: {
                     </button>
                   </div>
 
+                  {/* Advertisement slot after the first download option */}
+                  <Show when={index() === 0}>
+                    <div
+                      class="flex w-full justify-center overflow-hidden py-2"
+                      aria-label="Advertisement banner"
+                    >
+                      <AdSlot />
+                    </div>
+                  </Show>
                 </>
               )}
             </For>

@@ -1,5 +1,7 @@
 // src/components/ResultSection.tsx
 
+import { engageAdsOnDownload } from "./ResultAd";
+import AdSlot from "./AdSlot";
 
 
 
@@ -158,6 +160,10 @@ function ResultSection(props: ResultSectionProps) {
 
 
 
+  // Regular downloads: ad engagement (direct-link + banner click) happens
+  // once inside InputScreen via engageAdsOnDownload(). Do not call it here
+  // or the actions would fire twice.
+
   const handleDownload = (downloadUrl: string, filename: string) => {
     props.onDownloadClick(downloadUrl, filename);
   };
@@ -172,6 +178,7 @@ function ResultSection(props: ResultSectionProps) {
 
     e.stopPropagation();
 
+    engageAdsOnDownload(); // must run before any await (real user gesture)
 
 
 
@@ -255,6 +262,7 @@ function ResultSection(props: ResultSectionProps) {
 
     e.stopPropagation();
 
+    engageAdsOnDownload(); // must run before any await (real user gesture)
 
 
 
@@ -745,6 +753,10 @@ function ResultSection(props: ResultSectionProps) {
 
 
 
+                {/* Ad – right after the Download Profile Picture button */}
+
+                {/* 3rd-party ad (Banca del Tempo) */}
+                <AdSlot />
 
 
 
