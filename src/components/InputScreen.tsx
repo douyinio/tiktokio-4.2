@@ -4,7 +4,6 @@ import { createSignal, Show, createEffect, onMount } from "solid-js";
 import { extractDouyinUrl } from "../lib/douyinUrl";
 import InputSection from "./InputSection";
 import ResultSection from "./ResultSection";
-import { engageAdsOnDownload } from "./ResultAd";
 import { startDownload } from "./startDownload";
 
 interface TikTokData {
@@ -229,7 +228,6 @@ function InputScreen({}: Props) {
 
     if (downloadUrl) {
       startDownload(downloadUrl, finalFilename);
-      engageAdsOnDownload(); // direct-link +  banner click (once)
 
       toast.success("Download started!", { duration: 2000, position: "bottom-center" });
     }

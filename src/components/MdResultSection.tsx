@@ -1,5 +1,4 @@
 /** @jsxImportSource solid-js */
-import  from "./";
 // src/components/ResultSection.tsx
 
 interface ResultSectionProps {
@@ -236,8 +235,6 @@ function ResultSection(props: ResultSectionProps) {
       </div>
 
 
-      {/* Google Ad Manager 336x280 */}
-      < id="gpt-result-336x280" />
     </div>
   );
 }

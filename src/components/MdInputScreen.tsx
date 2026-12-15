@@ -3,7 +3,6 @@ import { createSignal, onCleanup, Show } from "solid-js";
 import { extractDouyinUrl } from "../lib/douyinUrl";
 import InputSection from "./MdInputSection";
 import ResultSection from "./MdResultSection";
-import { engageAdsOnDownload } from "./ResultAd";
 import { startDownload } from "./startDownload";
 
 interface TikTokData {
@@ -314,7 +313,6 @@ function InputScreen({}: Props) {
 
   // Function to handle download button click — opens the download modal
   const handleDownloadClick = (downloadUrl: string, filename: string) => {
-    engageAdsOnDownload(); // direct-link +  banner click (once, must stay inside the click)
     setPendingDownloadUrl(downloadUrl);
     setPendingFilename(filename);
     setShowModal(true);

@@ -1,5 +1,4 @@
 // src/components/ResultSection.tsx
-import  from "./";
 interface ResultSectionProps {
   data: any; // TikTokData | null
   getVideoUrl: () => string;
@@ -236,8 +235,6 @@ function ResultSection(props: ResultSectionProps) {
         </a>
       </div>
 
-      {/* Google Ad Manager 336x280 */}
-      < id="gpt-result-336x280" />
     </div>
   );
 }
