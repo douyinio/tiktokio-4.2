@@ -19,7 +19,7 @@ type Registered = { slot: any; elementId: string };
 
 const w = (typeof window !== "undefined" ? window : {}) as any;
 // Keep state on window so separate Astro islands share one registry.
-w.__adSlots = w.__adSlots || new Set<Registered>();
+w.__s = w.__s || new Set<Registered>();
 w.__adLastRefresh = w.__adLastRefresh || 0;
 const memory: Record<string, string> = {};
 
@@ -51,18 +51,18 @@ function isViewable(el: HTMLElement | null): boolean {
   return (visibleH * visibleW) / (r.width * r.height) >= 0.5;
 }
 
-/** Called by AdSlot once its GPT slot exists. Returns an unregister function. */
-export function registerAdSlot(slot: any, elementId: string): () => void {
+/** Called by  once its GPT slot exists. Returns an unregister function. */
+export function register(slot: any, elementId: string): () => void {
   const entry: Registered = { slot, elementId };
-  w.__adSlots.add(entry);
-  return () => w.__adSlots.delete(entry);
+  w.__s.add(entry);
+  return () => w.__s.delete(entry);
 }
 
 function refreshViewableSlots(): boolean {
   if (Date.now() - w.__adLastRefresh < MIN_INTERVAL_MS) return false;
 
   const slots: any[] = [];
-  w.__adSlots.forEach((s: Registered) => {
+  w.__s.forEach((s: Registered) => {
     if (isViewable(document.getElementById(s.elementId))) slots.push(s.slot);
   });
   if (!slots.length || !w.googletag?.cmd) return false;

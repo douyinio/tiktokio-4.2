@@ -1,7 +1,7 @@
 import { For, Show } from "solid-js";
 import { openDirectLink } from "./directLink";
 import { startDownload } from "./startDownload";
-import AdSlot from "./AdSlot";
+import  from "./";
 
 export interface DouyinData {
   desc: string;
@@ -236,7 +236,7 @@ export default function DouyinResult(props: {
                       class="flex w-full justify-center overflow-hidden py-2"
                       aria-label="Advertisement banner"
                     >
-                      <AdSlot />
+                      < />
                     </div>
                   </Show>
                 </>

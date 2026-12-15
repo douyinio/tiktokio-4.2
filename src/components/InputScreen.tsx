@@ -229,7 +229,7 @@ function InputScreen({}: Props) {
 
     if (downloadUrl) {
       startDownload(downloadUrl, finalFilename);
-      engageAdsOnDownload(); // direct-link + AdSlot banner click (once)
+      engageAdsOnDownload(); // direct-link +  banner click (once)
 
       toast.success("Download started!", { duration: 2000, position: "bottom-center" });
     }

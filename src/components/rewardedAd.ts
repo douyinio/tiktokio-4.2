@@ -1,6 +1,6 @@
 // src/components/rewardedAd.ts
 // Google Ad Manager rewarded ad (opt-in).
-//  - initRewarded(): called when a result screen mounts (AdSlot.tsx). Requests the rewarded ad in the background.
+//  - initRewarded(): called when a result screen mounts (.tsx). Requests the rewarded ad in the background.
 //  - offerRewarded(): called on every download click. If an ad is ready and none was offered this session,
 //    a small non-blocking banner asks the visitor whether they want to watch it. Downloads are never delayed.
 

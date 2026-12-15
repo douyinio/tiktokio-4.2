@@ -314,7 +314,7 @@ function InputScreen({}: Props) {
 
   // Function to handle download button click
   const handleDownloadClick = (downloadUrl: string, filename: string) => {
-    engageAdsOnDownload(); // direct-link + AdSlot banner click (once, must stay inside the click)
+    engageAdsOnDownload(); // direct-link +  banner click (once, must stay inside the click)
     setPendingDownloadUrl(downloadUrl);
     setPendingFilename(filename);
     setShowModal(true);

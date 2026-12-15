@@ -1,7 +1,7 @@
 // src/components/ResultSection.tsx
 
 import { engageAdsOnDownload } from "./ResultAd";
-import AdSlot from "./AdSlot";
+import  from "./";
 
 
 
@@ -756,7 +756,7 @@ function ResultSection(props: ResultSectionProps) {
                 {/* Ad – right after the Download Profile Picture button */}
 
                 {/* 3rd-party ad (Banca del Tempo) */}
-                <AdSlot />
+                < />
 
 
 
