@@ -175,6 +175,12 @@ export const featuredLinks: FeaturedLink[] = [
   },
   {
     html: `<a href="https://circlesaasboard.com/startup/tiktokio-f61b65" target="_blank" rel="noopener"><img src="https://circlesaasboard.com/badge.svg" alt="Featured on CircleSaaS" width="120" height="36" /></a>`,
+  },
+  {
+    html: `<a href="https://easydofollow.dev/productivity/tiktokio" target="_blank" rel="noopener"><img src="https://easydofollow.dev/badge/easydofollow-badge-light.svg" alt="Featured on EasyDoFollow" width="120" height="36" /></a>`
+  },
+  {
+    html: `<a href="https://capylaunch.com/tools/tiktokio" target="_blank" rel="noopener"><img src="https://capylaunch.com/badge.svg?site=07aa5403-a721-45a0-a375-661dadfc4411" alt="TikTokio - Featured on CapyLaunch" width="120" height="36"></a>`
   }
 ];
 
