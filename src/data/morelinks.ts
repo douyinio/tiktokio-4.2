@@ -184,9 +184,30 @@ export const featuredLinks: FeaturedLink[] = [
   },
   {
     html: `<a href="https://racoondr.com/tiktokio.cam" target="_blank" rel="noopener"><img src="https://racoondr.com/badge/tiktokio.cam?style=default&theme=light&shape=rounded" alt="Domain Rating of tiktokio.cam" width="185" height="44" loading="lazy" /></a>`
+  },
+  {
+    html: `<a href="https://worthtotry.com" target="_blank" rel="noopener"><img src="https://worthtotry.com/badges/featured.png" alt="Featured on us" width="120" height="36" /></a>`
+  },
+  {
+    html: `<a href="https://launchaf.com/" target="_blank" rel="noopener" data-launchaf-badge="true"><img src="https://launchaf.com/api/badge/light?v=launchaf-blue-2026-2" alt="Featured on LaunchAF" width="120" height="36" /></a>`
+  },
+ {
+    html: `<a href="https://mediapronet.com/?utm_source=tiktokio.cam&utm_medium=badge" target="_blank" rel="nofollow noopener noreferrer"><img src="https://mediapronet.com/api/badge?style=classic" alt="Check it out" height="36" /></a>`
+  },
+  {
+    html: `<a href="https://sellwithboost.com" target="_blank" rel="noopener noreferrer"><img src="https://sellwithboost.com/badge/listing.svg" alt="Listed on Sell With boost" style="height: 40px; width: auto;" /></a>`
+  },
+ {
+    html: `<a href="https://launchit.fast" target="_blank" rel="noopener"><img src="https://launchit.fast/img/launching.svg" alt="Featured on LaunchIt" /></a>`
+  },
+{
+    html: `<a href="https://launchit.fast" target="_blank" rel="noopener"><img src="https://launchit.fast/img/launching.svg" alt="Featured on LaunchIt" /></a>`
+  },
+{
+    html: `<a href="https://newtool.site/item/tiktokio?utm_source=tiktokio.cam" target="_blank" rel="noopener"><img src="https://newtool.site/badges/newtool-light.svg" alt="Featured on NewTool.site" height = "36px" width = "auto" /></a>`
   }
 
- 
+  
 ];
 
 
