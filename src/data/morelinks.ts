@@ -181,7 +181,12 @@ export const featuredLinks: FeaturedLink[] = [
   },
   {
     html: `<a href="https://capylaunch.com/tools/tiktokio" target="_blank" rel="noopener"><img src="https://capylaunch.com/badge.svg?site=07aa5403-a721-45a0-a375-661dadfc4411" alt="TikTokio - Featured on CapyLaunch" width="120" height="36"></a>`
+  },
+  {
+    html: `<a href="https://racoondr.com/tiktokio.cam" target="_blank" rel="noopener"><img src="https://racoondr.com/badge/tiktokio.cam?style=default&theme=light&shape=rounded" alt="Domain Rating of tiktokio.cam" width="185" height="44" loading="lazy" /></a>`
   }
+
+ 
 ];
 
 
