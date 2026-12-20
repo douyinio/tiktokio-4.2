@@ -65,7 +65,10 @@ export const GET: APIRoute = async ({ url }) => {
     if (type.includes("text/html") || type.includes("json")) throw new Error(`unexpected content-type ${type}`);
 
     const ext = wantsAudio || type === "audio/mpeg" ? ".mp3" : ".mp4";
-    const filename = `tiktokio.cam_douyin${ext}`;
+    // Optional readable name from the page, always forced to start with tiktokio.cam_
+    const rawTitle = (url.searchParams.get("title") || "").replace(/\.[a-z0-9]{2,4}$/i, "");
+    const safe = rawTitle.replace(/[^\w.\-]+/g, "_").replace(/^tiktokio\.cam_?/i, "").slice(0, 80);
+    const filename = `tiktokio.cam_${safe || "douyin"}${ext}`;
     const headers: Record<string, string> = {
       "Content-Type": ext === ".mp3" ? "audio/mpeg" : "video/mp4",
       "Content-Disposition": `attachment; filename="${filename}"; filename*=UTF-8''${encodeURIComponent(filename)}`,
@@ -75,11 +78,15 @@ export const GET: APIRoute = async ({ url }) => {
     const len = upstream.headers.get("content-length");
     if (len) headers["Content-Length"] = len;
 
+    headers["X-Proxy"] = "tiktokio";
     return new Response(upstream.body, { status: 200, headers });
   } catch (err: any) {
     clearTimeout(timer);
     console.error("[douyin/file] proxy failed, redirecting to original:", err?.message);
     // Graceful fallback: let the browser download straight from the provider.
-    return new Response(null, { status: 302, headers: { Location: target.toString(), "Cache-Control": "no-store" } });
+    return new Response(null, {
+      status: 302,
+      headers: { Location: target.toString(), "Cache-Control": "no-store", "X-Proxy-Fallback": String(err?.message || "error").slice(0, 100) },
+    });
   }
 };
