@@ -2,6 +2,7 @@
 // Hero with the downloader tool and a page-specific H1 (used by the English landing pages
 // that need their own heading instead of the shared tvd.hero.* keys).
 import InputScreen from "./InputScreen";
+import DouyinNotice from "./DouyinNotice.astro";
 
 const { title, subtitle } = Astro.props as { title: string; subtitle: string };
 ---
@@ -15,6 +16,7 @@ const { title, subtitle } = Astro.props as { title: string; subtitle: string };
         <InputScreen client:only="solid-js">
       <div slot="fallback" class="input-skeleton" aria-hidden="true"></div>
     </InputScreen>
+        <DouyinNotice />
       </div>
     </div>
   </div>

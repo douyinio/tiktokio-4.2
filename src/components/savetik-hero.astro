@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import Cobe from "@components/cobe.astro";
 import Link from "@components/ui/link.astro";
 import InputScreen from "./SaveTikInputScreen";
+import DouyinNotice from "./DouyinNotice.astro";
 
 // Remove old astro-i18next import
 // import { t } from "i18next";
@@ -29,6 +30,7 @@ const { dynamic = false } = Astro.props;
     <InputScreen client:only="solid-js">
       <div slot="fallback" class="input-skeleton" aria-hidden="true"></div>
     </InputScreen>
+        <DouyinNotice />
       
 
 </div>
