@@ -3,81 +3,209 @@ import Layout from "../layouts/Layout.astro";
 import ContentPage from "../components/content-page.astro";
 import DouyinDownloader from "../components/DouyinDownloader";
 
-const title = "Douyin Video Downloader Without Watermark | Tiktokio";
-const description = "Free Douyin video downloader. Paste a Douyin link or share text and save the video as MP4 or MP3 on phone or PC. No app or login needed.";
-const keywords = "douyin video downloader, download douyin video, douyin downloader without watermark, douyin to mp4, douyin to mp3, chinese tiktok downloader";
+const title = "Douyin Video Downloader: MP4 & MP3, No Watermark";
+const description =
+  "Free Douyin video downloader (抖音视频下载). Paste a Douyin link or full share text and save MP4 or MP3 without the app, on iPhone, Android or PC.";
+const keywords =
+  "douyin video downloader, download douyin video, douyin downloader without watermark, douyin to mp4, douyin to mp3, 抖音视频下载, 抖音无水印下载, chinese tiktok downloader, save douyin video, douyin link downloader, v.douyin.com downloader";
 
 const sections = [
   {
-    h2: "How to download a Douyin video",
-    steps: [
-      "Open the video in the Douyin app or on douyin.com.",
-      "Tap <strong>Share</strong>, then <strong>Copy link</strong> (复制链接).",
-      "Paste it in the box above. You can paste the whole share text; the link is picked out for you.",
-      "Press <strong>Download</strong>, then choose a video or audio button.",
+    h2: "What is a Douyin video downloader?",
+    paragraphs: [
+      "Douyin (抖音) is the short-video app that ByteDance runs for mainland China. It looks a lot like TikTok, but it is a separate service with its own accounts, creators, music and trends. Inside the app you can only watch and share a video; there is no simple way to keep a copy on your phone or computer.",
+      "A Douyin video downloader fixes that. You paste the link of a public video, the tool looks up the file behind it, and you save it as an <strong>MP4 video</strong> or an <strong>MP3 audio</strong> file. Tiktokio does this in your browser, so there is nothing to install and no account to create.",
     ],
   },
   {
-    h2: "Douyin without watermark, MP4 and MP3",
+    h2: "How to download a Douyin video in 4 steps",
+    steps: [
+      "Open the video in the Douyin app or on douyin.com.",
+      "Tap <strong>Share</strong>, then <strong>Copy link</strong> (复制链接).",
+      "Paste it in the box at the top of this page. You can paste the whole share message, including the Chinese caption; the link is picked out for you.",
+      "Press <strong>Download</strong>, then tap the video or audio button you want. The file is saved to your device with a <strong>tiktokio.cam</strong> file name.",
+    ],
+  },
+  {
+    h2: "Paste the full Douyin share text, not just the link",
     paragraphs: [
-      "The buttons show the files available for your link, which can include MP4, HD MP4 and MP3. Watermark-free and HD versions depend on what is available for that post, so the choices can differ from video to video.",
+      "When you tap Copy link, Douyin copies a whole message: a short code, the video caption, hashtags, the link and a line telling you to open the Douyin app. A typical share message looks like <em>“《视频标题》 # 话题 https://v.douyin.com/xxxxxxx/ 复制此链接，打开Dou音搜索，直接观看视频”</em>.",
+      "You do not have to clean this up. Paste the entire message and the downloader finds the <strong>v.douyin.com</strong> or <strong>douyin.com</strong> link inside it and ignores the rest. This is the quickest way to download Douyin videos from your phone, because you never have to edit the text.",
+    ],
+  },
+  {
+    h2: "Download Douyin without watermark",
+    paragraphs: [
+      "Videos saved from inside the Douyin app usually carry the Douyin logo and the creator’s username. When the source offers a clean file, the download buttons here give you the version <strong>without the Douyin watermark</strong>, so you can watch it full screen without the moving logo in the corner.",
+      "Which versions you see depends on the post. Some videos offer a standard and an HD file, some only one, and some also have an audio track. The page lists exactly what is available for your link, so the buttons can differ from video to video.",
+    ],
+  },
+  {
+    h2: "Douyin to MP4 and Douyin to MP3",
+    bullets: [
+      "<strong>Douyin to MP4:</strong> saves the full video with sound. It plays on iPhone, Android, Windows, Mac and most TVs and video editors.",
+      "<strong>HD MP4:</strong> when an HD file exists for the post, you will see a separate high-quality button. Use it for big screens and editing.",
+      "<strong>Douyin to MP3:</strong> saves only the sound, which is handy for a song, a voice clip or a trending audio you want to listen to offline.",
+    ],
+    paragraphs: [
+      "Not every Douyin video has a separate audio file. If you do not see an MP3 button, that file is not available for that post.",
     ],
   },
   {
     h2: "Which Douyin links work",
     bullets: [
-      "Short share links such as <strong>v.douyin.com/…</strong>",
+      "Short share links such as <strong>v.douyin.com/…</strong>, the format the app copies",
       "Video pages such as <strong>douyin.com/video/…</strong>",
-      "Feed or profile links that contain <strong>modal_id</strong>",
+      "Feed or profile links that contain <strong>modal_id</strong>, which carries the video number",
+      "The complete share message with Chinese text around the link",
     ],
-    paragraphs: ["Private or deleted videos cannot be downloaded, and photo posts are not supported yet."],
-  },
-  {
-    h2: "Douyin and TikTok: what is the difference?",
     paragraphs: [
-      "Douyin is the version of the short-video app made for mainland China by ByteDance, which also owns TikTok. The two have separate accounts and content, so Douyin links look different. For TikTok links, use our <a class=\"text-blue-700 underline\" href=\"/tiktok-video-downloader/\">TikTok video downloader</a>.",
+      "Private, deleted or age-restricted videos cannot be downloaded, and photo posts (image carousels) are not supported yet. The video must be public so anyone can open it without logging in.",
     ],
   },
   {
-    h2: "Download on iPhone, Android and computer",
+    h2: "Douyin vs TikTok: what is the difference?",
+    paragraphs: [
+      "Both apps are made by ByteDance and share the same idea, but they are two separate products for two different audiences. A Douyin link will not open a TikTok video, and the other way round.",
+    ],
+    table: {
+      head: ["", "Douyin (抖音)", "TikTok"],
+      rows: [
+        ["Made for", "Mainland China", "Everywhere outside mainland China"],
+        ["Link format", "v.douyin.com, douyin.com/video/…", "tiktok.com, vm.tiktok.com"],
+        ["Content and trends", "Chinese-language creators and trends", "Global creators and trends"],
+        ["Accounts", "Separate Douyin account", "Separate TikTok account"],
+        ["Download here", "Douyin video downloader (this page)", "<a class=\"text-blue-700 underline\" href=\"/tiktok-video-downloader/\">TikTok video downloader</a>"],
+      ],
+    },
+  },
+  {
+    h2: "Why people save Douyin videos",
     bullets: [
-      "<strong>iPhone:</strong> open this page in Safari; saved files appear in the Files app under Downloads.",
-      "<strong>Android:</strong> files are saved to your Downloads folder.",
-      "<strong>Windows and Mac:</strong> use any modern browser; no software is needed.",
+      "<strong>Watch offline</strong> on a flight, a commute or anywhere with a weak connection.",
+      "<strong>Keep a video the creator might delete</strong> or restrict later.",
+      "<strong>Language learning:</strong> replay short Mandarin clips and read the on-screen captions at your own pace.",
+      "<strong>Research and trend watching:</strong> keep examples of Chinese short-video formats, music and editing styles.",
+      "<strong>Share with friends</strong> who cannot open Douyin links outside China.",
+    ],
+  },
+  {
+    h2: "Download Douyin videos on iPhone, Android and computer",
+    bullets: [
+      "<strong>iPhone and iPad:</strong> open this page in Safari. After you tap a download button, the file appears in the Files app under Downloads, and you can move it to Photos from the Share menu.",
+      "<strong>Android:</strong> use Chrome. Files are saved to your Downloads folder and show up in your gallery or file manager.",
+      "<strong>Windows and Mac:</strong> use any modern browser such as Chrome, Edge, Firefox or Safari. The file goes to your Downloads folder, and no software is needed.",
+    ],
+  },
+  {
+    h2: "If your Douyin link does not work",
+    steps: [
+      "Check that the video is public. Private and deleted videos cannot be fetched.",
+      "Copy the link again from the Share menu and paste the whole message.",
+      "Make sure you copied a video link, not a profile, live stream or photo post.",
+      "Wait a minute and try again; very new videos and busy periods can take longer.",
+      "Reload the page, or try another browser or turn off a VPN if one is on.",
+    ],
+  },
+  {
+    h2: "Use downloaded Douyin videos responsibly",
+    paragraphs: [
+      "Every Douyin video belongs to its creator. Save videos for personal, offline viewing, and ask the creator for permission before you repost, edit or use a video commercially. When you do share a clip, credit the original creator.",
     ],
   },
 ];
 
 const faqs = [
-  { q: "Is this Douyin downloader free?", a: "Yes. It is free to use and you do not need an account. The page is supported by ads." },
-  { q: "Do I need the Douyin app or a Chinese phone number?", a: "You do not need either to use this page. You only need the link to a public video." },
-  { q: "Why does my link not work?", a: "The video may be private or deleted, the link may be incomplete, or the service may be busy. Copy the link again and retry after a few minutes." },
-  { q: "Can I reuse a downloaded video?", a: "The video belongs to its creator. Save it for personal viewing, and get permission before reposting or using it commercially." },
+  {
+    q: "Is this Douyin video downloader free?",
+    a: "Yes. It is free to use, with no account and no limits on how many links you try. The page is supported by ads.",
+  },
+  {
+    q: "How do I download a Douyin video without the app?",
+    a: "Copy the link from any place you can see the video, for example a message a friend sent you, paste it into the box on this page and press Download. You do not need the Douyin app or a Chinese phone number to use the downloader.",
+  },
+  {
+    q: "Can I paste the whole Douyin share text?",
+    a: "Yes. Paste the entire message that Douyin copies, with the Chinese caption and hashtags. The downloader finds the douyin.com link inside the text by itself.",
+  },
+  {
+    q: "Can I download Douyin videos without a watermark?",
+    a: "When a clean version of the video is available, the page shows a download button without the Douyin watermark. Availability depends on the individual video, so some posts may only offer one version.",
+  },
+  {
+    q: "How do I convert Douyin to MP3?",
+    a: "After the video loads, tap the audio or MP3 button if it is shown. It saves only the sound. If there is no audio button, that file is not available for the post.",
+  },
+  {
+    q: "Where are my downloaded Douyin videos saved?",
+    a: "They go to your browser’s default download location: the Downloads folder on Android, Windows and Mac, and the Files app on iPhone. File names start with tiktokio.cam so they are easy to find.",
+  },
+  {
+    q: "Why does my Douyin link not work?",
+    a: "The video may be private or deleted, the link may be incomplete, it may be a photo post or live stream, or the service may be busy. Copy the link again from the Share menu and retry after a few minutes.",
+  },
+  {
+    q: "Can I download Douyin videos from the homepage too?",
+    a: "Yes. The box on the <a class=\"text-blue-700 underline\" href=\"/\">Tiktokio homepage</a> accepts Douyin links as well as TikTok links, so you can use whichever page you prefer.",
+  },
+  {
+    q: "Can I reuse a downloaded Douyin video?",
+    a: "The video belongs to its creator. Save it for personal viewing, and get permission before reposting or using it commercially.",
+  },
 ];
 
 const related = [
   { href: "/tiktok-video-downloader/", label: "TikTok Video Downloader" },
   { href: "/tiktok-mp3-downloader/", label: "TikTok to MP3" },
   { href: "/tiktok-photo-downloader/", label: "TikTok Photo Downloader" },
+  { href: "/tiktok-thumbnail-downloader/", label: "TikTok Thumbnail Downloader" },
+  { href: "/", label: "Tiktokio Home" },
 ];
 
 const appSchema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Tiktokio Douyin Video Downloader",
+  alternateName: "Douyin Video Downloader",
   url: "https://tiktokio.cam/douyin-video-downloader/",
+  description,
   applicationCategory: "MultimediaApplication",
   operatingSystem: "Any",
+  browserRequirements: "Requires a modern web browser with JavaScript",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+};
+
+const howToSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "How to download a Douyin video",
+  description: "Save a public Douyin video as MP4 or MP3 using a link or the full share text.",
+  step: [
+    { "@type": "HowToStep", name: "Open the video", text: "Open the video in the Douyin app or on douyin.com." },
+    { "@type": "HowToStep", name: "Copy the link", text: "Tap Share, then Copy link (复制链接)." },
+    { "@type": "HowToStep", name: "Paste it", text: "Paste the link or the whole share message into the box on this page." },
+    { "@type": "HowToStep", name: "Download", text: "Press Download, then choose the video or audio button." },
+  ],
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://tiktokio.cam/" },
+    { "@type": "ListItem", position: 2, name: "Douyin Video Downloader", item: "https://tiktokio.cam/douyin-video-downloader/" },
+  ],
 };
 ---
 
 <Layout title={title} description={description} keywords={keywords} lang="en">
   <script type="application/ld+json" set:html={JSON.stringify(appSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(howToSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   <div class="bg-gradient-to-r from-blue-800 to-indigo-900 px-4 pb-12 pt-24 text-center">
     <h1 class="text-2xl font-bold text-white sm:text-4xl">Douyin Video Downloader</h1>
-    <p class="mt-2 text-lg text-gray-100">Download Douyin videos as MP4 or MP3 from a link or share text.</p>
+    <p class="mt-2 text-lg text-gray-100">Download Douyin (抖音) videos as MP4 or MP3 from a link or the full share text. Free, no app needed.</p>
     <DouyinDownloader client:load />
   </div>
-  <ContentPage sections={sections} faqs={faqs} related={related} />
+  <ContentPage sections={sections} faqs={faqs} related={related} updated="December 2026" />
 </Layout>
