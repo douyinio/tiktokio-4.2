@@ -10,9 +10,19 @@ export function startDownload(url: string, filename: string) {
   if (typeof document === "undefined" || !url) return;
 
   // Douyin links are marked "#direct": skip the TikTok download worker for them.
+  // These files come from the provider's own server, which would name them after itself
+  // (e.g. "TikVideo.App_..."). Send them through our same-origin proxy so they are saved as
+  // tiktokio.cam_<name>.<ext>.
   try {
-    const inner = new URL(url, window.location.href).searchParams.get("url");
-    if (inner?.startsWith("https://") && inner.endsWith("#direct")) url = inner;
+    const u = new URL(url, window.location.href);
+    const inner = u.searchParams.get("url");
+    if (inner?.startsWith("https://") && inner.endsWith("#direct")) {
+      const type = (u.searchParams.get("type") || "").toLowerCase() === ".mp3" ? ".mp3" : ".mp4";
+      const title = u.searchParams.get("title") || filename || "";
+      url =
+        `/api/douyin/file/?url=${encodeURIComponent(inner.replace(/#direct$/, ""))}` +
+        `&type=${type}&title=${encodeURIComponent(title)}`;
+    }
   } catch {}
 
   let sameOrigin = false;
