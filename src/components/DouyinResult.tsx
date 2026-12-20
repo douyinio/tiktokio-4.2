@@ -40,10 +40,11 @@ export default function DouyinResult(props: {
   const download = (url: string, label: string) => {
     // Preserve the existing direct-link and download flow.
     openDirectLink();
-    startDownload(
-      url,
-      `tiktokio.cam_douyin.${/mp3|audio/i.test(label) ? "mp3" : "mp4"}`
-    );
+    const isAudio = /mp3|audio/i.test(label);
+    const ext = isAudio ? ".mp3" : ".mp4";
+    // Same-origin proxy: the file is saved as tiktokio.cam_douyin.<ext>, not under the provider's name.
+    const proxied = `/api/douyin/file/?url=${encodeURIComponent(url.replace(/#direct$/, ""))}&type=${ext}`;
+    startDownload(proxied, `tiktokio.cam_douyin${ext}`);
   };
 
   const links = () => (props.data.links || []).filter((link) => !!link.url);
