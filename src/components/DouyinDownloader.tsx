@@ -23,7 +23,9 @@ export default function DouyinDownloader() {
       if (!res.ok || !json.result) throw new Error(json.error || "Could not load this video.");
       setData(json.result);
     } catch (err: any) {
-      setError(err instanceof SyntaxError || err instanceof TypeError
+      setError(err instanceof SyntaxError
+        ? "The server took too long to answer. Please try again."
+        : err instanceof TypeError
         ? "Network problem. Please try again."
         : (err?.message || "Could not load this video."));
     } finally {
