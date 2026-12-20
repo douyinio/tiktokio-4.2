@@ -372,7 +372,9 @@ function InputScreen({}: Props) {
   // Helper to get safe filename for downloads
   const getSafeFilename = () => {
     const author = getAuthorInfo().nickname;
-    return author.replace(/[^a-zA-Z0-9]/g, '_').substring(0, 50);
+    const base = author.replace(/[^a-zA-Z0-9]/g, '_').substring(0, 50);
+    // Always brand the downloaded file with our domain (never a provider's name).
+    return `tiktokio.cam_${base || 'video'}`;
   };
 
   // Handle form submission
