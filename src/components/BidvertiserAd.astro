@@ -1,0 +1,40 @@
+---
+// BidVertiser ad, placed right after the URL input in the HOME hero only.
+// - Visible while the input form is on screen; hidden as soon as the result section replaces it.
+// - Not used in any result section. Enabled per page via <Hero bidvertiser />.
+// - The BidVertiser script is kept as a plain inline <script> so it renders in place at page parse time.
+---
+<div id="bidvertiser-ad-wrapper" class="flex justify-center items-center w-full mt-4 mb-2 overflow-hidden">
+  <!-- Begin BidVertiser code -->
+  <script is:inline data-cfasync="false" src="//bdv.bidvertiser.com/BidVertiser.dbm?pid=458467&bid=2109497&fid=2109497" type="text/javascript"></script>
+  <!-- End BidVertiser code -->
+</div>
+
+<script is:inline>
+  // Show the ad only on the input screen, never on the result screen.
+  (function () {
+    var wrapper = document.getElementById('bidvertiser-ad-wrapper');
+    if (!wrapper) return;
+    var parent = wrapper.parentElement || document.body;
+    var seenInput = false;
+
+    function hasInputForm() {
+      var island = parent.querySelector('astro-island');
+      var root = island || parent;
+      return !!root.querySelector('input[type="text"], input[type="url"], input:not([type]), textarea');
+    }
+
+    function toggleAd() {
+      if (hasInputForm()) {
+        seenInput = true;
+        wrapper.style.display = '';
+      } else if (seenInput) {
+        // input form was replaced by the result section
+        wrapper.style.display = 'none';
+      }
+    }
+
+    toggleAd();
+    new MutationObserver(toggleAd).observe(parent, { childList: true, subtree: true });
+  })();
+</script>

@@ -2,10 +2,13 @@
 import { getLangFromUrl } from "../i18n/utils";
 import InputScreen from "./InputScreen";
 import { useTranslations } from "../i18n/utils";
+import BidvertiserAd from "./BidvertiserAd.astro";
 
 // English homepage hero (uses home.* keys so other pages are not affected)
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+// Only the pages that pass <Hero bidvertiser /> show the BidVertiser ad (home page).
+const { bidvertiser = false } = Astro.props;
 ---
 <div class="relative isolate pt-14 bg-amber-600">
   <div class="sm:pt-10">
@@ -18,6 +21,7 @@ const t = useTranslations(lang);
         <InputScreen client:only="solid-js">
       <div slot="fallback" class="input-skeleton" aria-hidden="true"></div>
     </InputScreen>
+        {bidvertiser && <BidvertiserAd />}
       </div>
     </div>
   </div>
