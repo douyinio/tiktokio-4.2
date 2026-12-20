@@ -11,30 +11,66 @@ export class DouyinError extends Error {
 // (see components/startDownload.ts). The fragment is never sent to the file server.
 const direct = (url: string) => `${url.split("#")[0]}#direct`;
 
+// One call to the provider. Returns the parsed payload or throws.
+async function askProvider(link: string): Promise<any> {
+  const response = await fetch("https://tikvideo.app/api/ajaxSearch", {
+    method: "POST",
+    headers: {
+      accept: "*/*",
+      "content-type": "application/x-www-form-urlencoded; charset=UTF-8",
+      "x-requested-with": "XMLHttpRequest",
+      referer: "https://tikvideo.app/en/download-douyin-video",
+    },
+    body: new URLSearchParams({ q: link, lang: "en", cftoken: "" }).toString(),
+    signal: AbortSignal.timeout(9000),
+  });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const json: any = await response.json();
+  if (json?.status !== "ok" || !json?.data) {
+    throw new Error(`unexpected provider response: ${JSON.stringify(json)?.slice(0, 200)}`);
+  }
+  return json;
+}
+
+// v.douyin.com short link -> https://www.douyin.com/video/<id> (providers handle this form best).
+async function resolveDouyinShortLink(link: string): Promise<string | null> {
+  try {
+    const res = await fetch(link, {
+      redirect: "manual",
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1",
+      },
+      signal: AbortSignal.timeout(5000),
+    });
+    const loc = res.headers.get("location") || res.url || "";
+    const id = loc.match(/\/(?:video|note)\/(\d{8,})/)?.[1] || loc.match(/[?&]modal_id=(\d{8,})/)?.[1];
+    return id ? `https://www.douyin.com/video/${id}` : null;
+  } catch (error: any) {
+    console.error("[douyin] short link resolve failed:", error?.message);
+    return null;
+  }
+}
+
 export async function fetchDouyin(url: string) {
   let payload: any;
   try {
-    const response = await fetch("https://tikvideo.app/api/ajaxSearch", {
-      method: "POST",
-      headers: {
-        accept: "*/*",
-        "content-type": "application/x-www-form-urlencoded; charset=UTF-8",
-        "x-requested-with": "XMLHttpRequest",
-        referer: "https://tikvideo.app/en/download-douyin-video",
-      },
-      body: new URLSearchParams({ q: url, lang: "en", cftoken: "" }).toString(),
-      signal: AbortSignal.timeout(9000),
-    });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    payload = await response.json();
-  } catch (error: any) {
-    console.error("[douyin] provider request failed:", error?.message);
-    throw new DouyinError("The Douyin service is not responding. Please try again later.");
-  }
-
-  if (payload?.status !== "ok" || !payload?.data) {
-    console.error("[douyin] unexpected provider response:", JSON.stringify(payload)?.slice(0, 300));
-    throw new DouyinError("Could not read this Douyin video. Check that the link is public.");
+    payload = await askProvider(url);
+  } catch (firstError: any) {
+    console.error("[douyin] provider failed for original link:", firstError?.message);
+    // Fallback: resolve the share link ourselves and retry with the full video URL.
+    const canonical = await resolveDouyinShortLink(url);
+    try {
+      payload = await askProvider(canonical && canonical !== url ? canonical : url);
+    } catch (secondError: any) {
+      console.error("[douyin] provider retry failed:", secondError?.message);
+      const unreadable = /unexpected provider response/.test(`${firstError?.message} ${secondError?.message}`);
+      throw new DouyinError(
+        unreadable
+          ? "Could not read this Douyin video. Check that the link is public."
+          : "The Douyin service is not responding. Please try again later."
+      );
+    }
   }
 
   const $ = cheerio.load(payload.data);
