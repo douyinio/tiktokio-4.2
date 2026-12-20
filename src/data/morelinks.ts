@@ -201,13 +201,61 @@ export const featuredLinks: FeaturedLink[] = [
     html: `<a href="https://launchit.fast" target="_blank" rel="noopener"><img src="https://launchit.fast/img/launching.svg" alt="Featured on LaunchIt" /></a>`
   },
 {
-    html: `<a href="https://launchit.fast" target="_blank" rel="noopener"><img src="https://launchit.fast/img/launching.svg" alt="Featured on LaunchIt" /></a>`
+    html: `<a href="https://newtool.site/item/tiktokio?utm_source=tiktokio.cam" target="_blank" rel="noopener"><img src="https://newtool.site/badges/newtool-light.svg" alt="Featured on NewTool.site" height = "36px" width = "auto" /></a>`
   },
 {
-    html: `<a href="https://newtool.site/item/tiktokio?utm_source=tiktokio.cam" target="_blank" rel="noopener"><img src="https://newtool.site/badges/newtool-light.svg" alt="Featured on NewTool.site" height = "36px" width = "auto" /></a>`
-  }
+    html: `<a href="https://megalaun.ch/" target="_blank" rel="noopener"><img src="https://megalaun.ch/badges/featured/asset?theme=light" alt="Featured on MegaLaunch" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://launchpadly.co/startup/tiktokio?ref=badge" target="_blank" rel="noopener noreferrer" data-launchpadly-badge="tiktokio" data-launchpadly-badge-variant="listed-on"><img src="https://launchpadly.co/embed/badges/startup/tiktokio.svg?variant=listed-on" alt="Launchpadly Startup Directory" width="120" height="36" style="display:block;border:0;" /></a>`
+  },
+{
+    html: `<a href="https://indieshowcase.io"><img src="https://indieshowcase.io/badge/featured-light.svg" alt="Featured" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://www.featuredlane.com/tool/tiktokio-tiktok-video-downloader-no-watermark?ref=badge" target="_blank" rel="noopener"><img src="https://www.featuredlane.com/badge/eff50c7c38d639c3205d7a46-light.svg" alt="TikTokio: TikTok Video Downloader Ohne Wasserzeichen on FeaturedLane" width="120" height="36" style="width:220px;height:54px" /></a>`
+  },
+{
+    html: `<a href="https://dododirectory.com" target="_blank" rel="noopener"><img src="https://dododirectory.com/badge-light.png" alt="Featured on DodoDirectory" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://sumodir.com" target="_blank" rel="dofollow"><img src="https://sumodir.com/badge.png" alt="Featured on SumoDir" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://launchorbit.co" target="_blank" rel="noopener noreferrer"><img src="https://launchorbit.co/api/badge?theme=dark&v=10" alt="Featured on Launch Orbit" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://www.outdr.lol/card/tiktokio.cam" target="_blank" rel="noopener"><img src="https://www.outdr.lol/badge/tiktokio.cam.svg?theme=light&style=seal" alt="Domain Rating 13 on outdr.lol" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://toolso.ai" target="_blank" rel="noopener noreferrer"><img src="https://toolso.ai/badges/featured-light.svg" alt="Featured on Toolso.ai" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://saascubes.com" rel="noopener" title="Listed on SaaS Cubes"><img src="https://saascubes.com/images/badges/badge-gold.png" alt="Listed on SaaS Cubes" width="120" height="36" /></a>`
+  },
+{
+    html: `<a href="https://aitrustlist.com/?utm_source=tiktokio.cam" target="_blank" rel="noopener noreferrer"><img src="https://aitrustlist.com/badge-light.svg" alt="Featured on AITrustList" style="height: 36px; width: auto;" /></a>`
+  },
+{
+    html: `<a href="https://tooldirs.com" target="_blank"><img src="https://tooldirs.com/badge/badge_light.svg" alt="Featured on ToolDirs" width="120" height="36" /></a>`
+  },
+ {
+    html: `<a href="https://saasdb.net" rel="dofollow"><img src="https://saasdb.net/badge/featured-light.svg" alt="Featured on SaaSDB" width="136" /></a>`
+  },
+{
+    html: `<a href="https://www.popwebtools.com" target="_blank" rel="noopener noreferrer"><img src="https://www.popwebtools.com/images/featured-badge-light.png" alt="Featured on PopWebTools" width="120" height="36" style="display:block;border:0;" /></a>`
+  },
+{
+    html: `<a href="https://lift-off.sh/p/tiktokio" target="_blank" title="LiftOff launch badge"><img src="https://lift-off.sh/images/badges/badgeLaunchedLight.webp" alt="TikTokio on LiftOff Badge" width="120" height="auto"  /></a>`
+  },
+{
+    html: `<a href="https://nukkadly.com"><img src="https://nukkadly.com/live_on_nukkadly_white.png" alt="Live on Nukkadly" height="36" /></a>`
+  },
+
+
+
 
   
-];
+  ];
 
 
