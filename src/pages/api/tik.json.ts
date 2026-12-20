@@ -17,7 +17,7 @@ async function resolveShortUrl(url: string): Promise<string> {
       headers: {
         'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.1 Mobile/15E148 Safari/604.1',
       },
-      signal: AbortSignal.timeout(10000)
+      signal: AbortSignal.timeout(4000)
     });
     
     const resolvedUrl = response.url;
@@ -166,39 +166,27 @@ function transformLibraryResponse(libraryData: any) {
   };
 }
 
-async function tryLibraryDownloader(url: string) {
-  const versions = ["v3", "v2", "v1"];
-  let lastError = null;
+// Hard time limit for any provider (the library ignores AbortSignal, so we race it).
+function withTimeout<T>(promise: Promise<T>, ms: number, label: string): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  const timeout = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${label} timeout after ${ms}ms`)), ms);
+  });
+  return Promise.race([promise, timeout]).finally(() => clearTimeout(timer)) as Promise<T>;
+}
 
-  for (const version of versions) {
-    try {
-      console.log(`\n=== Trying TikTok library version ${version} ===`);
-      
-      const result = await TikTok.Downloader(url, {
-        version: version,
-        showOriginalResponse: false
-      });
-
-      console.log(`Raw ${version} response status:`, result.status);
-      
-      if (result.status === "success" && result.result) {
-        const transformedData = transformLibraryResponse(result);
-        if (transformedData && transformedData.result) {
-          console.log(`✅ Success with library version ${version}`);
-          return transformedData;
-        }
-      }
-      
-      throw new Error(result.message || `Library version ${version} returned no valid data`);
-      
-    } catch (error: any) {
-      console.log(`❌ Library version ${version} failed:`, error.message);
-      lastError = error;
-      await new Promise(resolve => setTimeout(resolve, 500));
-    }
+// One library version, with its own time limit. No retry delay.
+async function tryLibraryVersion(url: string, version: "v1" | "v2" | "v3") {
+  const result: any = await withTimeout(
+    TikTok.Downloader(url, { version, showOriginalResponse: false }) as Promise<any>,
+    7000,
+    `library ${version}`
+  );
+  if (result?.status === "success" && result.result) {
+    const transformed = transformLibraryResponse(result);
+    if (transformed && transformed.result) return transformed;
   }
-
-  throw lastError || new Error("All library downloader versions failed");
+  throw new Error(result?.message || `Library ${version} returned no valid data`);
 }
 
 async function fallbackToExternalServices(url: string) {
@@ -269,7 +257,7 @@ async function fallbackToExternalServices(url: string) {
         headers: {
           'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.1 Mobile/15E148 Safari/604.1',
         },
-        signal: AbortSignal.timeout(10000)
+        signal: AbortSignal.timeout(7000)
       });
 
       if (!response.ok) {
@@ -291,11 +279,29 @@ async function fallbackToExternalServices(url: string) {
   throw new Error("All fallback services failed");
 }
 
+// Tiny in-memory cache (per warm serverless instance). Download links expire, so keep it short.
+const CACHE_TTL_MS = 5 * 60 * 1000;
+const CACHE_MAX = 200;
+const cache = new Map<string, { at: number; data: any }>();
+function cacheGet(key: string) {
+  const hit = cache.get(key);
+  if (!hit) return null;
+  if (Date.now() - hit.at > CACHE_TTL_MS) {
+    cache.delete(key);
+    return null;
+  }
+  return hit.data;
+}
+function cacheSet(key: string, data: any) {
+  if (cache.size >= CACHE_MAX) cache.delete(cache.keys().next().value as string);
+  cache.set(key, { at: Date.now(), data });
+}
+
 export const GET: APIRoute = async ({ request, url: requestUrl }) => {
   // Add CORS headers
   const headers = {
     "Content-Type": "application/json",
-    "Cache-Control": "public, max-age=300",
+    "Cache-Control": "public, max-age=300, s-maxage=300, stale-while-revalidate=600",
     "Access-Control-Allow-Origin": "*",
     "Access-Control-Allow-Methods": "GET, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type"
@@ -367,21 +373,34 @@ export const GET: APIRoute = async ({ request, url: requestUrl }) => {
     
     console.log("Processing URL:", processedUrl);
 
-    let data;
-    try {
-      data = await tryLibraryDownloader(processedUrl);
-    } catch (libraryError: any) {
-      console.log("\n⚠️ Library failed, trying fallback services...");
-      console.log("Library error:", libraryError.message);
-      
+    // Normalise the URL: drop tracking params (?is_from_webapp=1&sender_device=pc...) so
+    // the same video always hits the same cache entry and providers get a clean link.
+    if (!processedUrl.includes("/t/") && !processedUrl.includes("vm.tiktok.com")) {
+      processedUrl = processedUrl.split("?")[0].split("#")[0];
+    }
+
+    // Serve repeat requests instantly from a small in-memory cache.
+    const cached = cacheGet(processedUrl);
+    let data: any = cached;
+
+    if (!data) {
+      // Run all providers AT THE SAME TIME; first valid answer wins.
+      // (Before: v3 -> v2 -> v1 -> TikWM one after another, each with no timeout.)
       try {
-        data = await fallbackToExternalServices(processedUrl);
-      } catch (fallbackError: any) {
-        console.log("❌ All services failed");
+        data = await Promise.any([
+          fallbackToExternalServices(processedUrl),
+          tryLibraryVersion(processedUrl, "v3"),
+          tryLibraryVersion(processedUrl, "v2"),
+          tryLibraryVersion(processedUrl, "v1"),
+        ]);
+      } catch (allErrors: any) {
+        const msgs = (allErrors?.errors || []).map((e: any) => e?.message).join(" | ");
+        console.log("❌ All providers failed:", msgs);
         throw new Error("Both library and fallback services failed to return valid data");
       }
+      if (data?.result) cacheSet(processedUrl, data);
     }
-    
+
     if (!data || !data.result) {
       throw new Error("No data returned from any service");
     }
