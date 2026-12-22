@@ -1,41 +1,43 @@
 ---
 // One-line notice shown right after the input box on every tool page:
-// tells visitors they can also download Douyin videos from the homepage.
+// tells visitors they can also download Douyin videos with the Douyin Downloader.
 // Hidden once the result section replaces the input form.
 import { getLangFromUrl } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url) as string;
 
-// text: sentence before the link, linkText: anchor text, tail: sentence after the link
-const copy: Record<string, { lead: string; link: string; tail: string }> = {
-  en: { lead: "Good to know: you can also download Douyin videos. Paste a Douyin link on the", link: "homepage", tail: "." },
-  ar: { lead: "معلومة مفيدة: يمكنك أيضًا تحميل فيديوهات Douyin. الصق رابط Douyin في", link: "الصفحة الرئيسية", tail: "." },
-  de: { lead: "Gut zu wissen: Du kannst auch Douyin-Videos herunterladen. Füge einen Douyin-Link auf der", link: "Startseite", tail: " ein." },
-  es: { lead: "Dato útil: también puedes descargar videos de Douyin. Pega un enlace de Douyin en la", link: "página de inicio", tail: "." },
-  fr: { lead: "À savoir : vous pouvez aussi télécharger des vidéos Douyin. Collez un lien Douyin sur la", link: "page d'accueil", tail: "." },
-  hi: { lead: "ध्यान दें: आप Douyin वीडियो भी डाउनलोड कर सकते हैं। Douyin लिंक को", link: "होमपेज", tail: " पर पेस्ट करें।" },
-  id: { lead: "Info: kamu juga bisa mengunduh video Douyin. Tempel tautan Douyin di", link: "beranda", tail: "." },
-  it: { lead: "Da sapere: puoi scaricare anche i video di Douyin. Incolla un link Douyin nella", link: "home page", tail: "." },
-  ko: { lead: "참고: Douyin 영상도 다운로드할 수 있습니다. Douyin 링크를", link: "홈페이지", tail: "에 붙여넣으세요." },
-  ms: { lead: "Tahukah anda: anda juga boleh memuat turun video Douyin. Tampal pautan Douyin di", link: "laman utama", tail: "." },
-  nl: { lead: "Goed om te weten: je kunt ook Douyin-video's downloaden. Plak een Douyin-link op de", link: "homepage", tail: "." },
-  pt: { lead: "Bom saber: você também pode baixar vídeos do Douyin. Cole um link do Douyin na", link: "página inicial", tail: "." },
-  ru: { lead: "Полезно знать: можно скачивать и видео Douyin. Вставьте ссылку Douyin на", link: "главной странице", tail: "." },
-  tl: { lead: "Alamin: maaari ka ring mag-download ng mga Douyin video. I-paste ang Douyin link sa", link: "homepage", tail: "." },
-  tr: { lead: "Bilmekte fayda var: Douyin videolarını da indirebilirsiniz. Douyin bağlantısını", link: "ana sayfaya", tail: " yapıştırın." },
-  vi: { lead: "Lưu ý: bạn cũng có thể tải video Douyin. Hãy dán liên kết Douyin tại", link: "trang chủ", tail: "." },
+const douyinUrl = "https://tiktokio.cam/douyin-video-downloader/";
+const anchorText = "Douyin Downloader";
+
+// lead: sentence before the link, tail: sentence after the link
+const copy: Record<string, { lead: string; tail: string }> = {
+  en: { lead: "Good to know: you can also download Douyin videos. Paste your Douyin link into our", tail: "." },
+  ar: { lead: "معلومة مفيدة: يمكنك أيضًا تحميل فيديوهات Douyin. الصق رابط Douyin في أداة", tail: "." },
+  de: { lead: "Gut zu wissen: Du kannst auch Douyin-Videos herunterladen. Füge deinen Douyin-Link in unseren", tail: " ein." },
+  es: { lead: "Dato útil: también puedes descargar videos de Douyin. Pega tu enlace de Douyin en nuestro", tail: "." },
+  fr: { lead: "À savoir : vous pouvez aussi télécharger des vidéos Douyin. Collez votre lien Douyin dans notre outil", tail: "." },
+  hi: { lead: "ध्यान दें: आप Douyin वीडियो भी डाउनलोड कर सकते हैं। अपना Douyin लिंक हमारे", tail: " में पेस्ट करें।" },
+  id: { lead: "Info: kamu juga bisa mengunduh video Douyin. Tempel tautan Douyin di", tail: "." },
+  it: { lead: "Da sapere: puoi scaricare anche i video di Douyin. Incolla il link Douyin nel nostro", tail: "." },
+  ko: { lead: "참고: Douyin 영상도 다운로드할 수 있습니다. Douyin 링크를", tail: "에 붙여넣으세요." },
+  ms: { lead: "Tahukah anda: anda juga boleh memuat turun video Douyin. Tampal pautan Douyin di", tail: "." },
+  nl: { lead: "Goed om te weten: je kunt ook Douyin-video's downloaden. Plak je Douyin-link in onze", tail: "." },
+  pt: { lead: "Bom saber: você também pode baixar vídeos do Douyin. Cole seu link do Douyin no nosso", tail: "." },
+  ru: { lead: "Полезно знать: можно скачивать и видео Douyin. Вставьте ссылку Douyin в наш", tail: "." },
+  tl: { lead: "Alamin: maaari ka ring mag-download ng mga Douyin video. I-paste ang Douyin link sa aming", tail: "." },
+  tr: { lead: "Bilmekte fayda var: Douyin videolarını da indirebilirsiniz. Douyin bağlantınızı", tail: " aracımıza yapıştırın." },
+  vi: { lead: "Lưu ý: bạn cũng có thể tải video Douyin. Hãy dán liên kết Douyin vào", tail: "." },
 };
 const t = copy[lang] || copy.en;
-const home = lang === "en" ? "/" : `/${lang}/`;
 ---
 
 <p
   id="douyin-notice"
-  class="mx-auto mt-4 mb-2 inline-flex max-w-[92%] flex-wrap items-center justify-center gap-x-1 rounded-full bg-white/90 px-4 py-2 text-sm text-gray-900 shadow-sm"
+  class="mx-auto mt-4 mb-2 inline-flex max-w-[92%] flex-wrap items-center justify-center gap-x-1 bg-white/90 px-4 py-2 text-sm text-gray-900 shadow-sm"
   role="note"
 >
   <span aria-hidden="true">🔔</span>
-  <span>{t.lead} <a href={home} class="font-semibold text-blue-700 underline hover:text-blue-900">{t.link}</a>{t.tail}</span>
+  <span>{t.lead} <a href={douyinUrl} class="font-semibold text-blue-700 underline hover:text-blue-900">{anchorText}</a>{t.tail}</span>
 </p>
 
 <script is:inline>
