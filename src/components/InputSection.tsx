@@ -1,5 +1,6 @@
 // src/components/InputSection.tsx
 import { toast } from "solid-toast";
+import MobileBanner from "./MobileBanner";
 
 interface InputSectionProps {
   url: string;
@@ -104,6 +105,8 @@ function InputSection(props: InputSectionProps) {
                 Paste
               </button>
             </div>
+            {/* Mobile-only ad between the input and the DOWNLOAD button */}
+            <MobileBanner />
             <button type="submit" 
               disabled={props.loading || props.autoProcessing}
               class="h-14 px-8 bg-blue-600 disabled:from-gray-500 disabled:to-gray-400 text-white font-medium rounded shadow-lg hover:shadow transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105 disabled:transform-none disabled:cursor-not-allowed">
