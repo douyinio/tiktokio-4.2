@@ -3,6 +3,8 @@ import { getLangFromUrl } from "../i18n/utils";
 import InputScreen from "./InputScreen";
 import { useTranslations } from "../i18n/utils";
 import BidvertiserAd from "./BidvertiserAd.astro";
+import DouyinNotice from "./DouyinNotice.astro";
+
 
 // English homepage hero (uses home.* keys so other pages are not affected)
 const lang = getLangFromUrl(Astro.url);
@@ -21,6 +23,8 @@ const { bidvertiser = false } = Astro.props;
         <InputScreen client:only="solid-js">
       <div slot="fallback" class="input-skeleton" aria-hidden="true"></div>
     </InputScreen>
+            <DouyinNotice />
+
         {bidvertiser && <BidvertiserAd />}
       </div>
     </div>
