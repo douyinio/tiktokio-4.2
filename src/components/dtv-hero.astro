@@ -25,9 +25,7 @@ const { dynamic = false } = Astro.props;
       <h1 class="text-2xl font-bold tracking-tight text-white sm:text-4xl">{t("main.hero.title")}</h1>
         <p class="mt-2 text-lg leading-8 text-gray-100">{t("main.hero.subtitle")}</p>
 
-    <InputScreen client:only="solid-js">
-      <div slot="fallback" class="input-skeleton" aria-hidden="true"></div>
-    </InputScreen>
+    <InputScreen client:load />
         <DouyinNotice />
       
 </div>

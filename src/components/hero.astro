@@ -20,9 +20,7 @@ const { bidvertiser = false } = Astro.props;
         <p class="mt-2 text-lg leading-8 text-gray-900">{t("home.main.hero.subtitle")}</p>
    
         
-        <InputScreen client:only="solid-js">
-      <div slot="fallback" class="input-skeleton" aria-hidden="true"></div>
-    </InputScreen>
+        <InputScreen client:load />
             <DouyinNotice />
 
         {bidvertiser && <BidvertiserAd />}

@@ -26,9 +26,7 @@ const { dynamic = false } = Astro.props;
     <div class="mx-auto max-w-6xl text-center">
       <h1 class="text-2xl font-bold tracking-tight text-white sm:text-4xl">{t("hero.tiktok_downloader_title")}</h1>
         <p class="mt-2 text-lg leading-8 text-gray-100">{t("hero.tiktok_downloader_subtitle")}</p>
-    <InputScreen client:only="solid-js">
-      <div slot="fallback" class="input-skeleton" aria-hidden="true"></div>
-    </InputScreen>
+    <InputScreen client:load />
         <DouyinNotice />
       
 </div>

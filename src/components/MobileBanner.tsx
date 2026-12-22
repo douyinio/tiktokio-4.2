@@ -54,11 +54,16 @@ function Banner() {
 }
 
 function MobileBanner() {
-  const query = window.matchMedia("(max-width: 767px)");
-  const [isMobile, setIsMobile] = createSignal(query.matches);
-  const update = () => setIsMobile(query.matches);
-  query.addEventListener("change", update);
-  onCleanup(() => query.removeEventListener("change", update));
+  const [isMobile, setIsMobile] = createSignal(false);
+
+  // onMount runs only in the browser, so server rendering is safe.
+  onMount(() => {
+    const query = window.matchMedia("(max-width: 767px)");
+    const update = () => setIsMobile(query.matches);
+    update();
+    query.addEventListener("change", update);
+    onCleanup(() => query.removeEventListener("change", update));
+  });
 
   return (
     <Show when={isMobile()}>

@@ -1,5 +1,6 @@
 // src/components/InputSection.tsx
 import { toast } from "solid-toast";
+import { createSignal, onMount } from "solid-js";
 import MobileBanner from "./MobileBanner";
 
 interface InputSectionProps {
@@ -17,6 +18,11 @@ interface InputSectionProps {
 }
 
 function InputSection(props: InputSectionProps) {
+  // The form is visible before its JavaScript arrives; keep it inactive until then,
+  // so an early tap cannot reload the page.
+  const [ready, setReady] = createSignal(false);
+  onMount(() => setReady(true));
+
   const handleInputChange = (e: Event) => {
     const newUrl = (e.target as HTMLInputElement).value;
     props.setUrl(newUrl);
@@ -90,6 +96,7 @@ function InputSection(props: InputSectionProps) {
           >
             <div class="relative flex-grow rounded bg-white">
               <input type="text"
+                readOnly={!ready()}
                 value={props.url}
                 onInput={handleInputChange}
                 onPaste={handlePasteInInput}
@@ -97,6 +104,7 @@ function InputSection(props: InputSectionProps) {
                 class="w-full h-14 border-gray-700 text-zinc-800 rounded-xl px-5 pr-20 focus:outline-none focus:border-transparent transition-all duration-300"
               />
               <button type="button" 
+                disabled={!ready()}
                 onClick={props.onPaste} 
                 class="absolute right-3 top-1/2 transform -translate-y-1/2 bg-linear-to-r from-purple-500 to-pink-500 text-white rounded-md hover:opacity-90 transition-opacity flex items-center gap-2 text-white px-4 py-3 rounded">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -108,7 +116,7 @@ function InputSection(props: InputSectionProps) {
             {/* Mobile-only ad between the input and the DOWNLOAD button */}
             <MobileBanner />
             <button type="submit" 
-              disabled={props.loading || props.autoProcessing}
+              disabled={!ready() || props.loading || props.autoProcessing}
               class="h-14 px-8 bg-blue-600 disabled:from-gray-500 disabled:to-gray-400 text-white font-medium rounded shadow-lg hover:shadow transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105 disabled:transform-none disabled:cursor-not-allowed">
               {props.loading ? (
                 <>
