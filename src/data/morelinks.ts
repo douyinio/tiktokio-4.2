@@ -251,8 +251,20 @@ export const featuredLinks: FeaturedLink[] = [
 {
     html: `<a href="https://nukkadly.com"><img src="https://nukkadly.com/live_on_nukkadly_white.png" alt="Live on Nukkadly" height="36" /></a>`
   },
+{
+    html: `<a href="https://peerbear.io/p/tiktokio" target="_blank" rel="noopener"><img src="https://peerbear.io/badge-light.svg" alt="Sniffed by PeerBear" width="120" height="36"></a>`
+  },
+  
+{
+    html: `<a href="https://launchbuck.com/p/tiktokio" target="_blank" rel="noopener noreferrer"><img src="https://launchbuck.com/badges/card-light.png" alt="TikTokio — Featured on LaunchBuck" width="120" height="36" /></a>`
+  },
 
-
+{
+    html: `<a href="https://domainrating.lol"><img src="https://domainrating.lol/badge.svg" width="120" height="36" alt="Listed on domainrating.lol" /></a>`
+ },
+{
+    html: `<a href="https://ftify.com/?ref=badge" target="_blank" rel="noopener"><img src="https://ftify.com/badge" alt="Listed on Ftify" width="120" height="36"></a>`
+ },
 
 
   
